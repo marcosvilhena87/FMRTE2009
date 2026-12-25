@@ -1,0 +1,35 @@
+﻿<ResourceDictionary
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" 
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:System="clr-namespace:System;assembly=mscorlib">
+	<!-- Resource dictionary entries should be defined here. -->
+	<SolidColorBrush x:Key="TitleBar_BackColor" Color="#FF084267"/>
+	<SolidColorBrush x:Key="TitleBar_FontColor" Color="#FFD7D7D7"/>
+	<FontFamily x:Key="TitlerBar_FontFamily">./..\Fonts\#Bitstream Vera Sans</FontFamily>
+	<System:Double x:Key="TitleBar_FontSize">9</System:Double>
+	<SolidColorBrush x:Key="AttributeName_FontColor" Color="Black"/>
+	<SolidColorBrush x:Key="AttributeValue_FontColor" Color="Black"/>
+	<System:Double x:Key="AttributeName_FontSize">10</System:Double>
+	<FontFamily x:Key="AttributeName_FontFamily">Segoe UI</FontFamily>
+	<FontFamily x:Key="AttributeValue_FontFamily">Segoe UI</FontFamily>
+	<System:Double x:Key="AttributeValue_FontSize">10</System:Double>
+	<SolidColorBrush x:Key="SimpleButton_BackColor_MouseOver" Color="#FF084267"/>
+	<SolidColorBrush x:Key="SimpleButton_FontColor_MouseOver" Color="#FFFFFFFF"/>
+	<SolidColorBrush x:Key="SimpleButton_BackColor" Color="#B2FFFFFF"/>
+	<BitmapImage x:Key="ButtonSettings_Image" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\icons\settings.png"/>
+	<SolidColorBrush x:Key="ButtonSettings_BackColor_MouseOver" Color="#FF7E7E7E"/>
+	<BitmapImage x:Key="Window_Default_RejectButton" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\icons\reject.png"/>
+    <BitmapImage x:Key="Window_Default_AcceptButton" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\icons\confirm.png"/>
+    <BitmapImage x:Key="Window_Default_Img_TopLeft" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_top_left.png"/>
+    <BitmapImage x:Key="Window_Default_Img_TopRight" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_top_right.png"/>
+    <BitmapImage x:Key="Window_Default_Img_TopMiddle" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_top_middle.png"/>
+    <BitmapImage x:Key="Window_Default_Img_MiddleLeft" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_middle_left.png"/>
+    <BitmapImage x:Key="Window_Default_Img_MiddleMiddle" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_middle_middle.png"/>
+    <BitmapImage x:Key="Window_Default_Img_MiddleRight" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_middle_right.png"/>
+    <BitmapImage x:Key="Window_Default_Img_BottomLeft" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_bottom_left.png"/>
+    <BitmapImage x:Key="Window_Default_Img_BottomMiddle" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_bottom_middle.png"/>
+    <BitmapImage x:Key="Window_Default_Img_BottomRight" CacheOption="OnLoad" CreateOptions="IgnoreImageCache" UriSource="miniFMRTE\windows\default\paper_bottom_right.png"/>
+    <FontFamily x:Key="Window_Default_TitleFont">#Bitstream Vera Sans</FontFamily>
+	<System:Double x:Key="Window_Default_TitleFontSize">11</System:Double>	
+	<SolidColorBrush x:Key="Window_Default_TitleFontColor" Color="#FF000000"/>
+
+</ResourceDictionary>
