@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WonderKidGenerator xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<GK_KeyAttributes>
+    <string>GoalKeeperAttributes.Handling</string>
+    <string>GoalKeeperAttributes.Reflexes</string>
+    <string>GoalKeeperAttributes.OneOnOnes</string>
+    <string>GoalKeeperAttributes.CommandOfArea</string>
+    <string>GoalKeeperAttributes.Communication</string>
+</GK_KeyAttributes>
+<GK_AdditionalAttributes>
+    <string>GoalKeeperAttributes.AerialAbility</string>
+    <string>GoalKeeperAttributes.Kicking</string>
+    <string>GoalKeeperAttributes.RushingOut</string>
+    <string>PhysicalAttributes.Agility</string>
+    <string>PhysicalAttributes.Acceleration</string>
+    <string>MentalAttributes.Positioning</string>
+    <string>MentalAttributes.Anticipation</string>
+    <string>MentalAttributes.Bravery</string>
+    <string>MentalAttributes.Decisions</string>
+    <string>MentalAttributes.Positioning</string>
+</GK_AdditionalAttributes>
+<SW_KeyAttributes>
+    <string>MentalAttributes.Positioning</string>
+    <string>TechnicalAttributes.Marking</string>
+    <string>TechnicalAttributes.Tackling</string>
+    <string>MentalAttributes.Concentration</string>
+    <string>PhysicalAttributes.Strength</string>
+</SW_KeyAttributes>
+<SW_AdditionalAttributes>
+    <string>MentalAttributes.Anticipation</string>
+    <string>MentalAttributes.Decisions</string>
+    <string>MentalAttributes.Aggression</string>
+    <string>MentalAttributes.Bravery</string>  
+</SW_AdditionalAttributes>    
+<FB_KeyAttributes>
+    <string>MentalAttributes.Positioning</string>
+    <string>TechnicalAttributes.Tackling</string>
+    <string>MentalAttributes.Workrate</string>
+    <string>PhysicalAttributes.Stamina</string>
+    <string>TechnicalAttributes.Marking</string>
+    <string>PhysicalAttributes.Pace</string>
+    <string>MentalAttributes.Anticipation</string>
+    <string>MentalAttributes.Concentration</string>
+</FB_KeyAttributes>
+<FB_AdditionalAttributes>
+    <string>TechnicalAttributes.Heading</string>
+    <string>PhysicalAttributes.Strength</string>
+    <string>TechnicalAttributes.Crossing</string>
+    <string>MentalAttributes.Bravery</string>
+    <string>MentalAttributes.Decisions</string>
+    <string>PhysicalAttributes.Acceleration</string>
+    <string>TechnicalAttributes.Passing</string>
+    <string>TechnicalAttributes.Technique</string>
+    <string>MentalAttributes.Teamwork</string>
+    <string>TechnicalAttributes.Longthrows</string>
+    <string>MentalAttributes.OffTheBall</string>
+    <string>MentalAttributes.Aggression</string>
+    <string>MentalAttributes.Creativity</string>    
+</FB_AdditionalAttributes>
+<DC_KeyAttributes>
+    <string>MentalAttributes.Positioning</string>
+    <string>TechnicalAttributes.Marking</string>
+    <string>MentalAttributes.Concentration</string>
+    <string>PhysicalAttributes.Strength</string>
+    <string>TechnicalAttributes.Tackling</string>
+</DC_KeyAttributes>
+<DC_AdditionalAttributes>
+    <string>PhysicalAttributes.Jumping</string>
+    <string>TechnicalAttributes.Heading</string>
+    <string>PhysicalAttributes.Pace</string>
+    <string>PhysicalAttributes.Acceleration</string>
+    <string>MentalAttributes.Anticipation</string>
+    <string>MentalAttributes.Decisions</string>
+    <string>TechnicalAttributes.Passing</string>
+</DC_AdditionalAttributes>
+<WB_KeyAttributes>
+    <string>MentalAttributes.Positioning</string>
+    <string>TechnicalAttributes.Tackling</string>
+    <string>MentalAttributes.Anticipation</string>
+    <string>PhysicalAttributes.Stamina</string>
+    <string>PhysicalAttributes.Pace</string>
+    <string>PhysicalAttributes.Acceleration</string>
+    <string>TechnicalAttributes.Crossing</string>
+    <string>MentalAttributes.Decisions</string>
+    <string>TechnicalAttributes.Dribbling</string>
+</WB_KeyAttributes>
+<WB_AdditionalAttributes>
+    <string>MentalAttributes.Workrate</string>
+    <string>MentalAttributes.OffTheBall</string>
+    <string>MentalAttributes.Aggression</string>
+    <string>MentalAttributes.Creativity</string>
+    <string>TechnicalAttributes.Technique</string>
+    <string>TechnicalAttributes.FirstTouch</string>
+    <string>TechnicalAttributes.Passing</string>    
+</WB_AdditionalAttributes>
+<DM_KeyAttributes>
+    <string>PhysicalAttributes.Stamina</string>
+    <string>PhysicalAttributes.Strength</string>
+    <string>PhysicalAttributes.Acceleration</string>
+    <string>PhysicalAttributes.Pace</string>
+    <string>TechnicalAttributes.Tackling</string>
+    <string>TechnicalAttributes.Passing</string>
+    <string>TechnicalAttributes.Marking</string>
+    <string>MentalAttributes.Teamwork</string>
+    <string>MentalAttributes.Workrate</string>
+    <string>MentalAttributes.Determination</string>
+    <string>MentalAttributes.Positioning</string>
+    <string>MentalAttributes.Anticipation</string>
+</DM_KeyAttributes>
+<DM_AdditionalAttributes>
+    <string>MentalAttributes.OffTheBall</string>
+    <string>TechnicalAttributes.FirstTouch</string>
+    <string>TechnicalAttributes.LongShots</string>
+    <string>TechnicalAttributes.Technique</string>
+    <string>MentalAttributes.Aggression</string>
+    <string>MentalAttributes.Composure</string>
+    <string>MentalAttributes.Creativity</string>    
+</DM_AdditionalAttributes>
+<MC_KeyAttributes>
+    <string>MentalAttributes.OffTheBall</string>
+    <string>MentalAttributes.Positioning</string>
+    <string>TechnicalAttributes.Passing</string>
+    <string>TechnicalAttributes.Technique</string>
+    <string>MentalAttributes.Creativity</string>
+    <string>MentalAttributes.Decisions</string>
+    <string>MentalAttributes.Anticipation</string>
+    <string>MentalAttributes.Teamwork</string>
+</MC_KeyAttributes>
+<MC_AdditionalAttributes/>    
+<WG_KeyAttributes>
+    <string>PhysicalAttributes.Acceleration</string>
+    <string>PhysicalAttributes.Pace</string>
+    <string>TechnicalAttributes.Dribbling</string>
+    <string>TechnicalAttributes.Technique</string>
+    <string>TechnicalAttributes.Crossing</string>
+    <string>TechnicalAttributes.Passing</string>
+    <string>MentalAttributes.Creativity</string>
+    <string>MentalAttributes.OffTheBall</string>
+    <string>PhysicalAttributes.Stamina</string>
+    <string>MentalAttributes.Workrate</string>  
+</WG_KeyAttributes>
+<WG_AdditionalAttributes>
+    <string>MentalAttributes.Teamwork</string>
+    <string>MentalAttributes.Anticipation</string>
+    <string>TechnicalAttributes.Finishing</string>
+    <string>MentalAttributes.Composure</string>
+    <string>MentalAttributes.Flair</string>
+    <string>TechnicalAttributes.FirstTouch</string>    
+</WG_AdditionalAttributes>
+<AM_KeyAttributes>
+    <string>TechnicalAttributes.Passing</string>
+    <string>MentalAttributes.OffTheBall</string>
+    <string>MentalAttributes.Creativity</string>
+    <string>TechnicalAttributes.Technique</string>
+    <string>TechnicalAttributes.FirstTouch</string>
+    <string>MentalAttributes.Flair</string>
+</AM_KeyAttributes>
+<AM_AdditionalAttributes>
+    <string>MentalAttributes.Decisions</string>
+    <string>MentalAttributes.Anticipation</string>
+    <string>PhysicalAttributes.Pace</string>
+    <string>PhysicalAttributes.Acceleration</string>
+    <string>PhysicalAttributes.Stamina</string>
+</AM_AdditionalAttributes>
+<FS_KeyAttributes>
+    <string>TechnicalAttributes.Finishing</string>
+    <string>TechnicalAttributes.FirstTouch</string>
+    <string>MentalAttributes.OffTheBall</string>
+    <string>MentalAttributes.Composure</string>
+    <string>MentalAttributes.Anticipation</string>
+</FS_KeyAttributes>
+<FS_AdditionalAttributes />
+<TS_KeyAttributes>
+    <string>TechnicalAttributes.Finishing</string>
+    <string>TechnicalAttributes.FirstTouch</string>
+    <string>MentalAttributes.OffTheBall</string>
+    <string>MentalAttributes.Anticipation</string>
+    <string>MentalAttributes.Composure</string>
+</TS_KeyAttributes>
+<TS_AdditionalAttributes>
+    <string>PhysicalAttributes.Jumping</string>
+    <string>PhysicalAttributes.Strength</string>
+    <string>PhysicalAttributes.Stamina</string>
+    <string>PhysicalAttributes.Balance</string>
+    <string>TechnicalAttributes.Heading</string>
+    <string>TechnicalAttributes.LongShots</string>
+    <string>MentalAttributes.Bravery</string>
+    <string>MentalAttributes.Positioning</string>
+</TS_AdditionalAttributes>
+<NormalAttributesProbabilities>
+    <Range1>2</Range1>
+    <Range2>3</Range2>
+    <Range3>28</Range3>
+    <Range4>40</Range4>
+    <Range5>22</Range5>
+    <Range6>5</Range6>
+</NormalAttributesProbabilities>
+<KeyAttributesProbabilities>
+    <Range1>2</Range1>
+    <Range2>3</Range2>
+    <Range3>10</Range3>
+    <Range4>31</Range4>
+    <Range5>44</Range5>
+    <Range6>11</Range6>
+</KeyAttributesProbabilities>
+<AdditionalKeyAttributesProbabilities>
+    <Range1>2</Range1>
+    <Range2>3</Range2>
+    <Range3>20</Range3>
+    <Range4>40</Range4>
+    <Range5>30</Range5>
+    <Range6>5</Range6>
+</AdditionalKeyAttributesProbabilities>
+</WonderKidGenerator>

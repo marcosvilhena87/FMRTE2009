@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FMRTEConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SkinInUse>Default</SkinInUse>
+  <RatingsPath />
+  <Distance>Meters</Distance>
+  <AttributesRange>20</AttributesRange>
+  <Language>english.xml</Language>
+  <Currency>Euro</Currency>
+  <LastShortlist />
+  <HidePlayerAttributeReplacementMessage>false</HidePlayerAttributeReplacementMessage>
+  <LastTimeCheckedVersion>2026-11-19T00:26:29.6076642-03:00</LastTimeCheckedVersion>
+</FMRTEConfig>
