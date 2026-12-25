@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ActionManager xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Command>INSPIRE_TEAM</Command>
+  <Category>FMRTE</Category>
+  <Registered>true</Registered>
+  <Actions>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>Morale</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>Jadeness</Attribute>
+      <Value>0</Value>
+      <DestinationID>0</DestinationID>
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>Contract.Unhappy</Attribute>
+      <Value>0</Value>
+      <DestinationID>0</DestinationID>
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>Contract.Happiness</Attribute>
+      <Value>100</Value>
+      <DestinationID>0</DestinationID>
+    </Action>
+  </Actions>
+</ActionManager>

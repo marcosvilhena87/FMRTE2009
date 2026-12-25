@@ -1,0 +1,1781 @@
+﻿<MainWindow xmlns="">
+  <!--  Information about this language and the author of this translation file -->
+  <LangInfo>
+    <AuthorName Name="BraCa Soft"/>
+    <Version Name="3.0"/>
+    <Contact Name="http://www.fmrte.com"/>
+    <LangName Name="English"/>
+  </LangInfo>
+
+  <!--  Main Window toolbar icons and buttons texts -->
+  <Toolbar>
+    <Buttons>
+      <LoadGame Name="Load Game"/>
+      <CurrentScreen Name="Current Screen"/>
+      <Options Name="Options"/>
+      <Donate Name="Donate"/>
+      <SaveChanges Name="Save Changes"/>
+      <Favorites Name="Favorites"/>
+    </Buttons>
+  </Toolbar>
+
+  <!-- Main Window tabControl -->
+  <MainTabControl>
+    <SearchTab Name="Search Results"/>
+  </MainTabControl>
+
+  <EditorInfo>
+    <SupportedVersion ID="3.0.050"/>
+  </EditorInfo>
+  <!-- Search Screen text -->
+  <SearchScreen>
+    <Results CitiesFounded="City - " StaffFounded="Staff - " PlayersFounded="Players - " NationsFounded="Nations - " TeamsFounded="Clubs - " Matches=" matches"/>
+    <FreePlayer Name="Free Player"/>
+    <FreeStaff Name="Free Agent"/>
+    <ContractExpired Name="Expired"/>
+    <ContractExpiring6Mon Name="Expiring in 6 Months"/>
+    <ContractExpiring1Year Name="Expiring in 1 Year"/>
+    <TeamStatusTransferListed Name="Transfer Listed"/>
+    <TeamStatusListedForLoan Name="Listed for Loan"/>
+    <EUNational Name="EU National"/>
+    <IntCaps Name="Int Caps"/>
+    <IntGoals Name="Int Goals"/>
+    <Feet Name="Feet"/>
+    <AgeAverage Name="Age Average"/>
+    <Tabs>
+      <Players>
+        <General Name="General"/>
+        <Contract Name="Contract"/>
+        <TechnicalGK Name="Technical/Gk"/>
+        <Mental Name="Mental Attributes"/>
+        <Physical Name="Physical/Hidden"/>
+      </Players>
+      <Staff>
+        <General Name="General"/>
+        <CoachingMental Name="Coaching/Mental"/>
+        <Tactical Name="Tactical/Non Tactical"/>
+        <Others Name="Others"/>
+      </Staff>
+    </Tabs>
+    <PlayerFilter Name="FMRTE - Player Filter File Type"/>
+    <StaffFilter Name="FMRTE - Staff Filter File Type"/>
+    <ClubFilter Name="FMRTE - Club Filter File Type"/>
+    <LoadFilter Name="Load"/>
+    <SaveFilter Name="Save"/>
+    <ClearFilter Name="Clear"/>
+    <FilterButton Name="Filter Options"/>
+  </SearchScreen>
+
+  <MassEdit Name="Mass Edit">
+    <WindowTitle Name="Mass Edit"/>
+    <MatchCAPA Name="Match CA to PA"/>
+    <ApplyTo Name="Apply To"/>
+    <PressToFilter Name="Press me To Filter"/>
+    <Apply Name="Apply"/>
+    <Players Name="players"/>
+    <Staff Name="staff members"/>
+    <Clubs Name="clubs"/>
+    <ListEmpty Name="The Filter's results are empty, first you must press the filter button"/>
+    <AreYouSure Name="Are You sure? You Should make a backup of your SaveGame as this operation is not reversible"/>
+    <OperationFinished Name="The Mass Edit Operation is now completed, have fun"/>
+    <ERROR Name="Error"/>
+    <INFO Name="Information"/>
+    <WARNING Name="Warning"/>
+  </MassEdit>
+
+  <!--  TreeView Items  -->
+  <TreeView>
+    <!-- Intro Tree Items -->
+    <Intro Name="FM - Real Time Editor">
+      <Information Name="Information"/>
+      <Contributions Name="Contributions"/>
+    </Intro>
+
+    <!-- Settings Tree Items -->
+    <Settings Name="Settings">
+      <General Name="General"/>
+      <ClubSettings Name="Club Settings"/>
+    </Settings>
+
+    <!-- Player Tree Items -->
+    <Player Name="Player">
+      <Information Name="Information"/>
+      <Positions Name="Positions"/>
+      <PreferedMoves Name="Prefered Moves"/>
+      <Contract Name="Contract"/>
+      <Relations Name="Relations"/>
+      <ScoutInfo Name="Scout Information"/>
+      <GeneralRating Name="General Rating"/>
+      <PositionalRating Name="Positional Rating"/>
+      <Swap Name="Swap Player"/>
+    </Player>
+
+    <!-- Staff Tree Items -->
+    <Staff Name="Staff">
+      <Information Name="Information"/>
+      <CoachAttributes Name="Coach Attributes"/>
+      <Contract Name="Contract"/>
+      <Relations Name="Relations"/>
+    </Staff>
+
+    <!-- Club Tree Items -->
+    <Club Name="Club">
+      <Information Name="Information"/>
+      <Finances Name="Finances"/>
+      <Teams Name="Teams"/>
+      <!-- Team Type -->
+      <Team0 Name=""/>
+      <Team1 Name="Reserves"/>
+      <Team3 Name="B"/>
+      <Team9 Name="U23"/>
+      <Team10 Name="U21"/>
+      <Team11 Name="U19"/>
+      <Team12 Name="U18"/>
+      <Team13 Name="C"/>
+      <Team18 Name="U20"/>
+      <TeamUnknown Name="Unknown"/>
+    </Club>
+  </TreeView>
+
+  <!--  Player Information Screen  -->
+  <PlayerInformation>
+    <ChangeNames>
+      <ChangeFirstName Name="Change the First Name"/>
+      <ChangeLastName Name="Change the Last Name"/>
+      <ChangeCommonName Name="Change the Common Name"/>
+      <SearchPlayersNamesMessage Name="Type the name that you want to change to"/>
+    </ChangeNames>
+    <PersonalDetails Name="Personal Details">
+      <Attributes>
+        <FirstName Name="First Name"/>
+        <LastName Name="Last Name"/>
+        <CommonName Name="Common Name"/>
+        <Nationality Name="Nationality"/>
+        <Born Name="Born"/>
+        <Height Name="Height"/>
+        <Weight Name="Weight"/>
+        <Value Name="Value"/>
+        <HairSkinColour Name="Hair/Skin Colour"/>
+        <UID Name="Unique ID"/>
+        <DaysInCountry Name="Days in the Current Country"/>
+        <AskValue Name="AskValue"/>
+        <IntCapsGoals Name="Int Caps/Goals"/>
+        <SubCapsGoals Name="Sub Caps/Goals"/>
+        <LeftFoot Name="Left Foot"/>
+        <RightFoot Name="Right Foot"/>
+        <ShowGKAttributes Name="Show GK Attributes"/>
+      </Attributes>
+      <Details Name="Details">
+        <MatchExercise Name="Match Exercise"/>
+        <Morale Name="Morale"/>
+        <Jadeness Name="Jadedness"/>
+        <Fitness Name="Fitness"/>
+        <Injury Name="Injury"/>
+        <Banned Name="Is Banned"/>
+        <CurrentRating Name="Current Rating"/>
+        <PotentialRating Name="Potential Rating"/>
+      </Details>
+    </PersonalDetails>
+    <Presets Name="Presets">
+      <Legend Name="Legend"/>
+      <WorldClass Name="World Class"/>
+      <International Name="International"/>
+      <Pro Name="Pro"/>
+      <Average Name="Average"/>
+      <Poor Name="Poor"/>
+      <VeryPoor Name="Very Poor"/>
+      <Plus Name="+1"/>
+      <Minus Name="-1"/>
+    </Presets>
+    <SaveMessage Name="Player information was saved"/>
+  </PlayerInformation>
+
+  <!--  Scout General Positions  -->
+  <Scout>
+    <GeneralPositions>
+      <Overview Name="Overview">
+        <GoalKeeper Name="Goal Keeper"/>
+        <Sweeper Name="Sweeper"/>
+        <CenterBack Name="Center Back"/>
+        <FullBack Name="Full Back"/>
+        <WingBack Name="Wing Back"/>
+        <DefensiveMidfielder Name="Defensive Midfielder"/>
+        <Midfielder Name="Midfielder"/>
+        <AtackingMidfielder Name="Attacking Midfielder"/>
+        <Winger Name="Winger"/>
+        <FastStriker Name="Fast Striker"/>
+        <TargetStriker Name="Target Striker"/>
+      </Overview>
+      <Current Name="Current"/>
+      <Potential Name="Potential"/>
+    </GeneralPositions>
+  </Scout>
+
+  <!--  Player Positions  -->
+  <PlayerPositions Name="Positions">
+    <GK Name="Goal Keeper"/>
+    <SW Name="Sweeper"/>
+    <DEF Name="Defender"/>
+    <WB Name="Wing Back"/>
+    <DM Name="Defensive Midfielder"/>
+    <MID Name="Midfielder"/>
+    <AM Name="Attacking Midfielder"/>
+    <FREEROLE Name="Free Role"/>
+    <ATC Name="Attacker"/>
+    <RightSide Name="Right Side"/>
+    <LeftSide Name="Left Side"/>
+    <CenterSide Name="Center Side"/>
+    <SaveMessage Name="Player Positions was saved"/>
+  </PlayerPositions>
+  <!-- New Positions -->
+  <PlayerNewPositions Name="New Positions">
+    <DL Name="Left Defender"/>
+    <DC Name="Center Defender"/>
+    <DR Name="Right Defender"/>
+    <DM Name="Defensive Midfielder"/>
+    <ML Name="Left Midfielder"/>
+    <MC Name="Center Midfielder"/>
+    <MR Name="Right Midfielder"/>
+    <AML Name="Attacking Left Midfielder"/>
+    <AMC Name="Attacking Center Midfielder"/>
+    <AMR Name="Attacking Right Midfielder"/>
+    <ST Name="Striker"/>
+    <WBL Name="Wing Back Left"/>
+    <WBR Name="Wing Back Right"/>
+  </PlayerNewPositions>
+
+  <!--  Player Technical Attributes  -->
+  <TechnicalAttributes Name="Technical Attributes">
+    <Crossing Name="Crossing"/>
+    <Dribbling Name="Dribbling"/>
+    <Finishing Name="Finishing"/>
+    <Heading Name="Heading"/>
+    <LongShots Name="Long Shots"/>
+    <Marking Name="Marking"/>
+    <Passing Name="Passing"/>
+    <Tackling Name="Tackling"/>
+    <FirstTouch Name="First Touch"/>
+    <Technique Name="Technique"/>
+    <Penalty Name="Penalty"/>
+    <Corner Name="Corner"/>
+    <SetPieces Name="Free Kick Taking"/>
+    <LongThrows Name="Long Throws"/>
+  </TechnicalAttributes>
+
+  <!--  Player GK Attributes  -->
+  <GKAttributes Name="Goal Keeper Attributes">
+    <AerialAbility Name="Aerial Ability"/>
+    <CommandOfArea Name="Command of Area"/>
+    <Communication Name="Communication"/>
+    <Eccentricity Name="Eccentricity"/>
+    <Handling Name="Handling"/>
+    <Kicking Name="Kicking"/>
+    <OneOnOnes Name="One on Ones"/>
+    <Reflexes Name="Reflexes"/>
+    <RushingOut Name="Rushing Out"/>
+    <TendencyToPunch Name="Tendency to Punch"/>
+    <Throwing Name="Throwing"/>
+  </GKAttributes>
+
+  <!--  Player Mental Attributes  -->
+  <MentalAttributes Name="Mental Attributes">
+    <Aggression Name="Aggression"/>
+    <Anticipation Name="Anticipation"/>
+    <Bravery Name="Bravery"/>
+    <Composure Name="Composure"/>
+    <Concentration Name="Concentration"/>
+    <Creativity Name="Creativity"/>
+    <Decisions Name="Decisions"/>
+    <Determination Name="Determination"/>
+    <Flair Name="Flair"/>
+    <Influence Name="Influence"/>
+    <OffTheBall Name="Off The Ball"/>
+    <Positioning Name="Positioning"/>
+    <TeamWork Name="Team Work"/>
+    <WorkRate Name="Work Rate"/>
+  </MentalAttributes>
+
+  <!--  Player Physical Attributes  -->
+  <PhysicalAttributes Name="Physical Attributes">
+    <Acceleration Name="Acceleration"/>
+    <Agility Name="Agility"/>
+    <Balance Name="Balance"/>
+    <Jumping Name="Jumping"/>
+    <NaturalFitness Name="Natural Fitness"/>
+    <Pace Name="Pace"/>
+    <Stamia Name="Stamina"/>
+    <Strength Name="Strength"/>
+    <InjuryProneness Name="Injury Proneness"/>
+  </PhysicalAttributes>
+
+  <!--  Player Hidden Attributes  -->
+  <HiddenAttributes Name="Hidden Attributes">
+    <Consistency Name="Consistency"/>
+    <Dirtiness Name="Dirtiness"/>
+    <ImpMatches Name="Imp Matches"/>
+    <Versatility Name="Versatility"/>
+  </HiddenAttributes>
+
+  <!--  Person Personality Attributes  -->
+  <PersonalityAttributes Name="Personality">
+    <Adaptability Name="Adaptability"/>
+    <Ambition Name="Ambition"/>
+    <Loyalty Name="Loyalty"/>
+    <Pressure Name="Pressure"/>
+    <Professional Name="Professional"/>
+    <Sportsmanship Name="Sportsmanship"/>
+    <Temperament Name="Temperament"/>
+    <Controversy Name="Controversy"/>
+  </PersonalityAttributes>
+
+  <!-- Persons Reputation-->
+  <PersonReputation Name="Reputation" >
+    <Home Name="Home"/>
+    <Current Name="Current"/>
+    <World Name="World"/>
+  </PersonReputation>
+
+  <!-- Persons Ability-->
+  <PersonAbility Name="Ability">
+    <CA Name="CA"/>
+    <PA Name="PA"/>
+    <DIF Name="Difference"/>
+  </PersonAbility>
+
+  <!-- Player Contracts Screen -->
+  <PlayerContract>
+    <Type Name="Type"/>
+    <Wages Name="Wages"/>
+    <Started Name="Started"/>
+    <Expires Name="Expires"/>
+    <Bonuses Name="Bonuses"/>
+    <JoinedClub Name="Joined Club"/>
+    <LoanFrom Name="On Loan From"/>
+    <AgreedPrice Name="Agreed Price"/>
+    <Value Name="Value"/>
+    <AskingPrice Name="Asking Price"/>
+    <Clausules Name="Clausules"/>
+    <TeamStatus Name="Team Status"/>
+    <TransfLoanStatus Name="Transfer/Loan Status"/>
+    <Happiness Name="Happiness"/>
+    <Unhappy Name="Unhappiness">
+      <BtnSelectAll Name="Select All"/>
+      <BtnClear Name="Clear"/>
+    </Unhappy>
+    <ContractDetails Name="Contract Details"/>
+    <TransferDetails Name="Transfer Details"/>
+    <ContractsType>
+      <Loan Name="Loan Contract"/>
+      <NonContract Name="Non Contract"/>
+      <Youth Name="Youth Contract"/>
+      <PartTime Name="Part Time Contract"/>
+      <FullTime Name="Full Time Contract"/>
+    </ContractsType>
+    <SaveMessage Name="Player contract was saved"/>
+  </PlayerContract>
+
+  <!-- Club Finances Screen -->
+  <ClubFinances Name="Finances">
+    <TransferBudgetSeason Name="Transfer Budget(Season)"/>
+    <TransferBudgetRemain Name="Transfer Budget(Remaining)"/>
+    <PercentageAvaiable Name="% of transfer revenue made avaiable"/>
+    <Sponsors Name="Sponsors"/>
+    <LoansOutStanding Name="Loans Outstanding"/>
+    <Balance Name="Balance"/>
+    <WageBudget Name="Wage Budget"/>
+    <WageUsed Name="Wage Used"/>
+    <SugarDaddy Name="Sugar Daddy"/>
+    <SaveMessage Name="Club Finances was saved"/>
+  </ClubFinances>
+
+  <!-- Club Players List COlumns Names -->
+  <ClubPlayersList>
+    <Morale Name="Morale"/>
+    <DisplayedName Name="Name"/>
+    <FirstName Name="First Name"/>
+    <LastName Name="Last Name"/>
+    <CommonName Name="Common Name"/>
+    <NationName Name="Nation"/>
+    <Value Name="Value"/>
+    <AskValue Name="Ask Value"/>
+    <PlayerID Name="Player UID"/>
+    <NationID Name="Nation UID"/>
+    <Born Name="Born"/>
+    <CA Name="CA"/>
+    <PA Name="PA"/>
+    <IsInjured Name="Is Injured"/>
+    <IsBaned Name="Is Baned"/>
+    <Age Name="Age"/>
+    <Condition Name="Condition (%)"/>
+    <GroupBox Name="Options"/>
+    <CreateHistoryPoints Name="Create History Points"/>
+    <HealButton Name="Heal Team"/>
+    <InspireButton Name="Inspire Team"/>
+    <UnbanButton Name="Remove Team bans"/>
+    <DestroyButton Name="Destroy Team"/>
+    <HealMessage Name="All Players were healed"/>
+    <InspireMessage Name="All Players were inspired"/>
+    <UnbanMessage Name="All Players bans were removed"/>
+    <DestroyMessage Name="All Players in the team were completely destroyed!"/>
+    <HistoryPointsMessage Name="History Points were created for all players"/>
+  </ClubPlayersList>
+
+  <!-- Clubs Kits-->
+  <Kits Name="Kits">
+    <Kit Name="Kit"/>
+  </Kits>
+
+  <!-- Club Affiliations-->
+  <Affiliations Name="Affiliations">
+    <List>
+      <Teams Name="Teams"/>
+      <Type Name="Type"/>
+    </List>
+    <Options Name="Information">
+      <Parent Name="Parent Club"/>
+      <Feeder Name="Feeder Club"/>
+      <StartDate Name="Start Date"/>
+      <MainBenefit Name="Main Benefit"/>
+      <AnnualFee Name="Annual Fee"/>
+      <Benefits Name="Friendship Benefits"/>
+    </Options>
+    <MainBenefits>
+      <Local Name="A local partnership in which players are loaned"/>
+      <National Name="A national partnership in which players are loaned"/>
+      <InterNational Name="An international partnership in which players are loaned"/>
+      <FirstOption Name="The parent team has first option on the feeder club's players"/>
+      <AvoidWorkPermit Name="To avoid work permit regulations."/>
+      <FinancialBenefits Name="Financial benefits for both teams"/>
+      <NA Name="N/A"/>
+    </MainBenefits>
+    <Benefits>
+      <MoveFreely Name="Players may move freely"/>
+      <GoOnLoan Name="Players may go on loan"/>
+      <FirstOption Name="Main club has first option to buy"/>
+      <PlayFriendlies Name="Play friendlies"/>
+      <AnnualPayment Name="Annual payment fee"/>
+      <HelpFeederClub Name="Help feeder club with a one-off upgrade to their facilities"/>
+      <MerchandisingSales Name="The presence of main club, in the feeder club country is a major benefit for all merchandising sales"/>
+    </Benefits>
+    <EditAffiliation>
+      <ChangeParent Name="Change the parent Club"/>
+      <ChangeFeeder Name="Change the feeder Club"/>
+      <SearchClubMessage Name="Type the name of the club to search"/>
+    </EditAffiliation>
+    <SaveMessage Name="Affiliations Clubs saved"/>
+  </Affiliations>
+
+  <!-- Club Information Screen -->
+  <ClubInformation Name="Overview">
+    <Status
+      Prof="Professional"
+      SemiPro="Semi-Professional"
+      Amateur="Amateur"
+    />
+    <Nation Name="Nation"/>
+    <YearFounded Name="Year Found"/>
+    <Status Name="Status"/>
+    <Reputation Name="Reputation"/>
+    <FavouredPer Name="Favoured Personnel"/>
+    <DislikedPer Name="Disliked Personnel"/>
+    <FierceRivals Name="Fierce Rivals"/>
+    <OtherRivals Name="Other Rivals"/>
+    <Facilities Name="Training Facilities"/>
+    <YouthFacilities Name="Youth Facilities"/>
+    <YouthAcademy Name="Youth Academy"/>
+    <Morale Name="Morale"/>
+    <AvgAttend Name="Average Attendance"/>
+    <MaxAttend Name="Maximum Attendance"/>
+    <MinAttend Name="Minimum Attendance"/>
+    <SaveMessage Name="Club Information Saved"/>
+  </ClubInformation>
+
+  <!--  Stadium Information -->
+  <Stadium Name="Stadium">
+    <Name Name="Name"/>
+    <Capacity Name="Capacity"/>
+    <Seating Name="Seating"/>
+    <UsedCapacity Name="Capacity Used"/>
+    <ExpCapacity Name="Expansion Capacity"/>
+    <PitchDimen Name="Pitch Dimensions"/>
+    <Length Name="Length:"/>
+    <Width Name="Width:"/>
+    <Roof Name="Roof"/>
+    <UndersoilHeating Name="Under Soil Heating"/>
+    <PitchCondition Name="Pitch Condition"/>
+  </Stadium>
+
+  <!-- Attributes used by filter...-->
+  <Attributes>
+    <Player Name="Player">
+      <IsRegen Name="Regen"/>
+      <InternationalRetirement Name="Retired From Int Foot."/>
+      <DeclaredForNation Name="Declared for Nation"/>
+      <UID Name="ID"/>
+      <CityOfBirth Name="City Of Birth"/>
+      <DisplayedName Name="Name"/>
+      <FirstName Name="First Name"/>
+      <LastName Name="Last Name"/>
+      <Nickname Name="Nickname"/>
+      <IsInjured Name="Injured"/>
+      <IsBanned Name="Banned"/>
+      <CA Name="CA"/>
+      <PA Name="PA"/>
+      <Value Name="Value"/>
+      <AskValue Name="Ask Value"/>
+      <Born Name="Born"/>
+      <Age Name="Age"/>
+      <Fitness Name="Fitness"/>
+      <Condition Name="Condition"/>
+      <Jadeness Name="Jadedness"/>
+      <IntCaps Name="Int.Caps"/>
+      <IntGoals Name="Int.Goals"/>
+      <U21Caps Name="U21.Caps"/>
+      <U21Goals Name="U21.Goals"/>
+      <Height Name="Height"/>
+      <Weight Name="Weight"/>
+      <Morale Name="Morale"/>
+      <AllNames Name="All Names"/>
+      <WorldReputation Name="World Rep."/>
+      <CurrentReputation Name="Current Rep."/>
+      <HomeReputation Name="Home Rep."/>
+      <HasContract Name="Has Contract"/>
+      <HasLoanContract Name="Has Loan Contract"/>
+      <PreferedMoves Name="Prefered Moves">
+        <PPM1 Name="Runs with ball down left"/>
+        <PPM2 Name="Runs with ball down right"/>
+        <PPM3 Name="Runs with ball through centre"/>
+        <PPM4 Name="Gets into opposition area"/>
+        <PPM5 Name="Moves into channels"/>
+        <PPM6 Name="Gets forward whenever possible"/>
+        <PPM7 Name="Plays short simple passes"/>
+        <PPM8 Name="Tries killer balls often"/>
+        <PPM9 Name="Shoots from distance"/>
+        <PPM10 Name="Shoots with power"/>
+        <PPM11 Name="Places shots"/>
+        <PPM12 Name="Curls ball"/>
+        <PPM13 Name="Likes to round keeper"/>
+        <PPM14 Name="Likes to try to beat offside trap"/>
+        <PPM15 Name="Uses outside of foot"/>
+        <PPM16 Name="Marks opponent tightly"/>
+        <PPM17 Name="Winds up opponents"/>
+        <PPM18 Name="Argues with officials"/>
+        <PPM19 Name="Plays with back to goal"/>
+        <PPM20 Name="Comes deep to get ball"/>
+        <PPM21 Name="Plays one-twos"/>
+        <PPM22 Name="Likes to lob keeper"/>
+        <PPM23 Name="Dictates tempo"/>
+        <PPM24 Name="Attempts overhead kicks"/>
+        <PPM25 Name="Looks for pass rather than attempting to score"/>
+        <PPM26 Name="Plays no through balls"/>
+        <PPM27 Name="Stops play"/>
+        <PPM28 Name="Knocks ball past opponent"/>
+        <PPM29 Name="Moves ball to right foot before dribble attempt"/>
+        <PPM30 Name="Moves ball to left foot before dribble attempt"/>
+        <PPM31 Name="Dwells on ball"/>
+        <PPM32 Name="Arrives late in opponents area"/>
+        <PPM33 Name="Tries to play way out of trouble"/>
+        <PPM34 Name="Stays back at all times"/>
+        <PPM35 Name="Avoids using weaker foot"/>
+        <PPM36 Name="Tries tricks"/>
+        <PPM37 Name="Tries long range free kicks"/>
+        <PPM38 Name="Dives into tackles"/>
+        <PPM39 Name="Does not dive into tackles"/>
+        <PPM40 Name="Cuts inside"/>
+        <PPM41 Name="Hugs line"/>
+        <PPM42 Name="Gets crowd going"/>
+        <PPM43 Name="Tries first time shots"/>
+        <PPM44 Name="Tries long range passes"/>
+        <PPM45 Name="Likes ball played into feet"/>
+        <PPM46 Name="Hits free kick with power"/>
+        <PPM47 Name="Likes to beat man repeatedly"/>
+        <PPM48 Name="Likes to switch ball to other flank"/>
+        <SaveMessage Name="Player Prefered Moves saved!"/>
+      </PreferedMoves>
+    </Player>
+    <PlayerRating Name="Rating">
+      <ActualRating Name="Actual Rating"/>
+      <PotentialRating Name="Potential Rating"/>
+      <ActualBestPos Name="Best Position"/>
+      <PotentialBestPos Name="Pot. Best Position"/>
+      <Weight Name="Weight"/>
+      <Settings Name="Rating Settings"/>
+      <Overview Name="Rating System"/>
+      <DialogFileType Name="FMRTE - Rating File"/>
+      <SaveMessage Name="Rating Settings saved!"/>
+    </PlayerRating>
+    <Contract Name="Contract">
+      <AppearanceBonus Name="Appearance Bonus"/>
+      <Club Name="Club"/>
+      <ContractExpiryDate Name="Expire Date"/>
+      <ContractStarted Name="Started"/>
+      <GoalBonus Name="Goal Bonus"/>
+      <CleanSheetBonus Name="Clean Sheet Bonus"/>
+      <WagePerWeek Name="Wages"/>
+      <ContractType Name="Type"/>
+      <TeamStatus Name="Team Status">
+        <Indispensable Name="Indispensable"/>
+        <FirstTeam Name="First Team"/>
+        <SquadRotation Name="Squad Rotation"/>
+        <Backup Name="Backup"/>
+        <HotProspect Name="Hot Prospect"/>
+        <DecentYoung Name="Decent Young"/>
+        <NotNeeded Name="Not Needed"/>
+      </TeamStatus>
+      <Unhappiness Name="">
+        <!--Major Concerns -->
+        <Motive1 Name="Wants to move to a bigger club"/>
+        <Motive2 Name="Feels he deserves an improved contract"/>
+        <Motive3 Name="Is angry that you don't consider him to be a first team regular"/>
+        <Motive4 Name="Unhappy at being fined"/>
+        <Motive5 Name="Worried about his future at the club"/>
+        <Motive9 Name="Wants a new challenge"/>
+        <Motive14 Name="Dislikes you and finds you difficult to work with"/>
+        <Motive17 Name="Wants to be transfer listed"/>
+        <Motive27 Name="Feels his pay should match the top players at the club"/>
+        <Motive33 Name="Feels the manager may be considering replacing him"/>
+        <Motive34 Name="Worried by the rumours that the club is signing a replacement for him"/>
+        <Motive35 Name="Feels there is too much competition for a first team place"/>
+        <Motive37 Name="Feels the club needs more squad depth to sustain its league form"/>
+        <Motive38 Name="Unhappy at the sale of the club's star player"/>
+        <Motive39 Name="Unknown"/>
+        <Motive63 Name="Unhappy at being told he won't play first-team football for the club again"/>
+        <!--Slight Concerns -->
+        <Motive6 Name="Having some difficulties adjusting to the English lifestyle"/>
+        <Motive7 Name="Has personal problems"/>
+        <Motive8 Name="Is unhappy at not being allowed to move clubs"/>
+        <Motive10 Name="Feels he has been victimised by you"/>"/>
+        <Motive11 Name="Unhappy at treatment of team-mate"/>
+        <Motive12 Name="Dislikes (player)"/>
+        <Motive13 Name="Dislikes the club's assistant manager"/>
+        <Motive15 Name="Feels he deserves a more important role in the team"/>
+        <Motive16 Name="Feels his training regime is harming his development"/>
+        <Motive18 Name="Is starting to feel homesick"/>
+        <Motive19 Name="Unhappy at being asked to have an injection which could potentially harm his career"/>
+        <Motive20 Name="Doesn't want to leave the club"/>
+        <Motive21 Name="Feels that he needs to be rested"/>
+        <Motive22 Name="Unsure of his future at the club after being stripped of the captaincy"/>
+        <Motive23 Name="Unhappy at being substituted"/>
+        <Motive24 Name="Concerned at the financial upheaval"/>
+        <Motive25 Name="Starting to feel pressured by the club's high valuation of him"/>
+        <Motive26 Name="Feels that referees in England are victimising him"/>
+        <Motive28 Name="Feels you are obstructing any chance of him leaving the club"/>
+        <Motive29 Name="Worried by the lack of managerial discipline"/>
+        <Motive30 Name="Disappointed by the lack of harmony at the club"/>
+        <Motive31 Name="Thinks the club may be underachieving"/>
+        <Motive32 Name="Considering leaving the club under the Bosman ruling"/>
+        <Motive36 Name="Feels you don't listen to your players"/>
+        <Motive40 Name="Has been unsettled by the recent transfer speculation"/>
+        <Motive41 Name="Hasn't settled as well as he would like in the area"/>
+        <Motive42 Name="Feels you aren't giving the team enough credit"/>
+        <Motive43 Name="Feels you have been too harsh on the team recently"/>
+        <Motive44 Name="Feels you are confusing the players with your dressing room team-talks"/>
+        <Motive45 Name="Feels you have been putting unnecessary pressure on the players"/>
+        <Motive46 Name="Feels certain players are being given more credit than others"/>
+        <Motive47 Name="Is unhappy with the way you talk to the players on matchday"/>
+        <Motive48 Name="Believes that you need to show more leadership and guidance in the dressing room"/>
+        <Motive49 Name="Is unhappy with the assistant manager's team talks"/>
+        <Motive50 Name="Has lost confidence in his manager's ability"/>
+        <Motive51 Name="Worried that the club may be forced to sell its best players"/>
+        <Motive52 Name="Is unhappy at your withdrawal of him from his international squad"/>
+        <Motive53 Name="Unknown"/>
+        <Motive54 Name="Doesn't want to be forced out of the club"/>
+        <Motive55 Name="Worried that the manager doesn't rate him as a player"/>
+        <Motive56 Name="Wants reassurance regarding his role at the club"/>
+        <Motive57 Name="Feels his critics are right and he is past his best"/>
+        <Motive58 Name="Feeling the pressure of public expectation"/>
+        <Motive59 Name="Feels the media have been overly critical of him"/>
+        <Motive60 Name="Feels the manager doesn't rate him highly enough"/>
+        <Motive61 Name="Will not be forced out of the club by the administrators"/>
+        <Motive62 Name="Wants to play as a/an (favoured position)"/>
+        <Motive64 Name="Doesn't want to be forced out of the club/Concerned at the clubs willingness to listen to offers for him"/>
+      </Unhappiness>
+      <TransferStatus Name="Transfer/Loan Status">
+        <None Name="None"/>
+        <Listed Name="Listed"/>
+        <ByRequest Name="By request"/>
+        <NotForSell Name="Not for sell"/>
+        <NotForLoan Name="Not for Loan"/>
+      </TransferStatus>
+      <AgreedPrice Name="Agreed Price"/>
+      <SquadNumber Name="Number"/>
+    </Contract>
+    <LoanContract Name="Loan Contract">
+      <AppearanceBonus Name="Appearance Bonus"/>
+      <Club Name="Club"/>
+      <ContractExpiryDate Name="Expire Date"/>
+      <ContractStarted Name="Started"/>
+      <GoalBonus Name="Goal Bonus"/>
+      <WagePerWeek Name="Wages"/>
+      <ContractType Name="Type"/>
+      <AgreedPrice Name="Agreed Price"/>
+    </LoanContract>
+    <Nation Name="Nation">
+      <Overview Name="Overview"/>
+      <ID Name="Nation ID"/>
+      <Name Name="Nation Name"/>
+      <Reputation Name="Reputation"/>
+      <Capital Name="Capital"/>
+      <Continent Name="Continent"/>
+      <Importance Name="Importance">
+        <VeryImportant Name="Very Important"/>
+        <Important Name="Important"/>
+        <Unimportant Name="Unimportant"/>
+        <Useless Name="Useless"/>
+      </Importance>
+      <Development Name="Development">
+        <Developed Name="Developed"/>
+        <Developing Name="Developing"/>
+        <ThirdWorld Name="Third World"/>
+      </Development>
+      <Economy Name="Economy"/>
+      <EuroMember Name="EU Member"/>
+      <YearsToGainNationality Name="Years to Gain Nationality"/>
+      <FIFAPosition Name="FIFA Position"/>
+      <FIFAScore Name="FIFA Score"/>
+      <LeagueImportancy Name="League Importance"/>
+      <SaveMessage Name="Nation saved!"/>
+    </Nation>
+    <GoalKeeperAttributes Name="GK Attributes">
+      <AerialAbility Name="Aerial Ability"/>
+      <CommandOfArea Name="Command Of Area"/>
+      <Communication Name="Communication"/>
+      <Eccentricity Name="Eccentricity"/>
+      <Handling Name="Handling"/>
+      <Kicking Name="Kicking"/>
+      <OneOnOnes Name="One On Ones"/>
+      <Reflexes Name="Reflexes"/>
+      <RushingOut Name="Rushing Out"/>
+      <TendencyToPunch Name="Tendency To Punch"/>
+      <Throwing Name="Throwing"/>
+    </GoalKeeperAttributes>
+    <MentalAttributes Name="Mental Attributes">
+      <Aggression Name="Aggression"/>
+      <Anticipation Name="Anticipation"/>
+      <Bravery Name="Bravery"/>
+      <Composure Name="Composure"/>
+      <Concentration Name="Concentration"/>
+      <Creativity Name="Creativity"/>
+      <Decisions Name="Decisions"/>
+      <Determination Name="Determination"/>
+      <Flair Name="Flair"/>
+      <Influence Name="Influence"/>
+      <OffTheBall Name="Off The Ball"/>
+      <Positioning Name="Positioning"/>
+      <Teamwork Name="Teamwork"/>
+      <Workrate Name="Workrate"/>
+    </MentalAttributes>
+    <PhysicalAttributes Name="Physical Attributes">
+      <Acceleration Name="Acceleration"/>
+      <Agility Name="Agility"/>
+      <Balance Name="Balance"/>
+      <Jumping Name="Jumping"/>
+      <LeftFoot Name="Left Foot"/>
+      <NaturalFitness Name="Natural Fitness"/>
+      <Pace Name="Pace"/>
+      <RightFoot Name="Right Foot"/>
+      <Stamina Name="Stamina"/>
+      <Strength Name="Strength"/>
+    </PhysicalAttributes>
+    <HiddenAttributes Name="Hidden Attributes">
+      <Consistency Name="Consistency"/>
+      <Dirtiness Name="Dirtiness"/>
+      <ImportantMatches Name="Important Matches"/>
+      <InjuryProness Name="Injury Proneness"/>
+      <Versatility Name="Versatility"/>
+    </HiddenAttributes>
+    <TechnicalAttributes Name="Technical Attributes">
+      <Corners Name="Corners"/>
+      <Crossing Name="Crossing"/>
+      <Dribbling Name="Dribbling"/>
+      <Finishing Name="Finishing"/>
+      <FirstTouch Name="First Touch"/>
+      <Freekicks Name="Freekicks"/>
+      <Heading Name="Heading"/>
+      <LongShots Name="Longshots"/>
+      <Longthrows Name="Longthrows"/>
+      <Marking Name="Marking"/>
+      <Passing Name="Passing"/>
+      <PenaltyTaking Name="Penalty Taking"/>
+      <Tackling Name="Tackling"/>
+      <Technique Name="Technique"/>
+    </TechnicalAttributes>
+    <PersonalityAttributes Name="Personality Attributes">
+      <Adaptability Name="Adaptability"/>
+      <Ambition Name="Ambition"/>
+      <Loyalty Name="Loyalty"/>
+      <Pressure Name="Pressure"/>
+      <Professional Name="Professional"/>
+      <Sportsmanship Name="Sportsmanship"/>
+      <Temperament Name="Temperament"/>
+      <Controversy Name="Controversy"/>
+    </PersonalityAttributes>
+    <Positions Name="Positions">
+      <FreeRole Name="Free Role"/>
+      <Attacker Name="Attacker" Small="S"/>
+      <AttackingMidfielder Name="Attacking Midfielder" Small="AM"/>
+      <Midfielder Name="Midfielder" Small="M"/>
+      <DefensiveMidfielder Name="Defensive Midfielder" Small="DM"/>
+      <Defender Name="Defender" Small="D"/>
+      <Sweeper Name="Sweeper" Small="SW"/>
+      <WingBack Name="WingBack" Small="WB"/>
+      <Goalkeeper Name="GoalKeeper" Small="GK"/>
+      <Left Name="Left" Small="L"/>
+      <Centre Name="Center" Small="C"/>
+      <Right Name="Right" Small="R"/>
+      <PositionsDesc Name="Positions"/>
+    </Positions>
+    <NewPositions Name="New Positions">
+      <AttackerCentral Name="Attacker Center"/>
+      <AttackingMidCentral Name="Attacking Mid. Center"/>
+      <AttackingMidLeft Name="Attacking Mid. Left"/>
+      <AttackingMidRight Name="Attacking Mid. Right"/>
+      <DefenderCentral Name="Defender Center"/>
+      <DefenderLeft Name="Defender Left"/>
+      <DefenderRight Name="Defender Right"/>
+      <DefensiveMidfielderCentral Name="Defensive Midfielder Center"/>
+      <MidfielderCentral Name="Midfielder Center"/>
+      <MidfielderLeft Name="Midfielder Left"/>
+      <MidfielderRight Name="Midfielder Right"/>
+      <WingBackLeft Name="Wingback Left"/>
+      <WingBackRight Name="Wingback Right"/>
+    </NewPositions>
+    <!-- Club zone-->
+    <Club>
+      <Name Name="Name"/>
+      <ShortName Name="Short Name"/>
+      <NumberOfAffiliatedClubs Name="Number of Affiliated Clubs"/>
+      <MaxAffiliatedClubNumber Name="Max Affiliated Clubs"/>
+    </Club>
+    <!-- Staff zone-->
+    <Staff>
+      <IsRegen Name="Regen"/>
+      <Information Name="Information"/>
+      <DisplayedName Name="Name"/>
+      <FirstName Name="First Name"/>
+      <LastName Name="Last Name"/>
+      <NickName Name="Nickname"/>
+      <Age Name="Age"/>
+      <Born Name="Born"/>
+      <CityOfBirth Name="City"/>
+      <CA Name="Current Ability"/>
+      <PA Name="Potential Ability"/>
+      <IntCaps Name="Int.Caps"/>
+      <IntGoals Name="Int.Goals"/>
+      <U21Caps Name="U21.Caps"/>
+      <U21Goals Name="U21.Goals"/>
+      <ID Name="ID"/>
+      <WorldReputation Name="World Rep."/>
+      <CurrentReputation Name="Current Rep."/>
+      <HomeReputation Name="Home Rep."/>
+      <HasContract Name="Has Contract"/>
+      <ContractJob Name="Job"/>
+      <Team Name="Team"/>
+      <NationalTeamJob Name="National Job"/>
+      <NationalTeam Name="National Team"/>
+    </Staff>
+    <StaffRating Name="Training Rating">
+      <Strength Name="Strength"/>
+      <Aerobic Name="Aerobic"/>
+      <Goalkeeping Name="Goalkeeping"/>
+      <Tactics Name="Tactics"/>
+      <BallControl Name="Ball Control"/>
+      <Defending Name="Defending"/>
+      <Attacking Name="Attacking"/>
+      <Shooting Name="Shooting"/>
+      <SetPieces Name="Set Pieces"/>
+    </StaffRating>
+    <ChairmanAttributes Name="Chairman Attributes">
+      <Business Name="Business"/>
+      <Interference Name="Interference"/>
+      <Patience Name="Patience"/>
+      <Resources Name="Resources"/>
+    </ChairmanAttributes>
+    <CoachingAttributes Name="Coaching Attributes">
+      <Attacking Name="Attacking"/>
+      <Defending Name="Defending"/>
+      <Fitness Name="Fitness"/>
+      <Goalkeepers Name="Goalkeepers"/>
+      <Mental Name="Mental"/>
+      <Player Name="Player"/>
+      <Tactical Name="Tactical"/>
+      <Technical Name="Technical"/>
+      <ManManagement Name="Man Management"/>
+      <WorkingWithYoungsters Name="Working With Youngsters"/>
+    </CoachingAttributes>
+    <StaffMentalAttributes Name ="Mental Attributes">
+      <Adaptability Name="Adaptability"/>
+      <JudgingPlayerAbility Name="Judging CA"/>
+      <JudgingPlayerPotential Name="Judging PA"/>
+      <LevelOfDiscipline Name="Level of Discipline"/>
+      <Motivating Name="Motivating"/>
+      <Physiotherapy Name="Physiotherapy"/>
+      <TacticalKnowledge Name="Tactical Knowledge"/>
+    </StaffMentalAttributes>
+    <StaffPersonality Name="Personality">
+      <Adaptability Name="Adaptability"/>
+      <Ambition Name="Ambition"/>
+      <Controversy Name="Controversy"/>
+      <Determination Name="Determination"/>
+      <Loyalty Name="Loyalty"/>
+      <Pressure Name="Pressure"/>
+      <Professionalism Name="Professionalism"/>
+      <Sportsmanship Name="Sportsmanship"/>
+      <Temperament Name="Temperament"/>
+    </StaffPersonality>
+    <NonTacticalAttributes Name="Non Tactical Attributes">
+      <BuyingPlayers Name="Buying Players"/>
+      <HardnessOfTraining Name="Hardness Of Training"/>
+      <MindGames Name="MindGames"/>
+      <SquadRotation Name="Squad Rotation"/>
+    </NonTacticalAttributes>
+    <RolesAttributes Name="Roles Attributes">
+      <AssistantManager Name="Assistant Manager"/>
+      <Coach Name="Coach"/>
+      <FitnessCoach Name="Fitness Coach"/>
+      <GoalkeepingCoach Name="Goalkeeping Coach"/>
+      <Manager Name="Manager"/>
+      <Physio Name="Physio"/>
+      <Scout Name="Scout"/>
+    </RolesAttributes>
+    <TacticalAttributes Name="Tactical Attributes">
+      <Attacking Name="Attacking"/>
+      <Depth Name="Depth"/>
+      <Directness Name="Directness"/>
+      <Flamboyancy Name="Flamboyancy"/>
+      <Flexibility Name="Flexibility"/>
+      <FreeRoles Name="Free Roles"/>
+      <Marking Name="Marking"/>
+      <OffSide Name="OffSide"/>
+      <Pressing Name="Pressing"/>
+      <SittingBack Name="Sitting Back"/>
+      <Tempo Name="Tempo"/>
+      <UseOfPlaymaker Name="Use Of Playmaker"/>
+      <UseOfSubstitutions Name="Use Of Substitutions"/>
+      <Width Name="Width"/>
+    </TacticalAttributes>
+    <GamerMentalAttributes Name="Mental Attributes">
+      <HandsOnApproach Name="Hands On Approach"/>
+      <DomesticPlayerBias Name="Domestic Player Bias"/>
+      <TacticalConsistency Name="Tactical Consistency"/>
+      <ClubPlayerLoyalty Name="Club/Player Loyalty"/>
+      <SquadDiscipline Name="Squad Discipline"/>
+      <FinancialControl Name="Financial Control"/>
+    </GamerMentalAttributes>
+
+    <League Name="League">
+      <Name Name="League Name"/>
+      <Information Name="Information"/>
+      <ID Name="ID"/>
+      <Reputation Name="Reputation"/>
+      <Standings Name="Standings"/>
+      <TeamName Name="Team"/>
+      <GamesPlayed Name="Games Played"/>
+      <Wins Name="W"/>
+      <Lost Name="L"/>
+      <Draws Name="D"/>
+      <GoalsScored Name="GS"/>
+      <GoalsAllowed Name="GA"/>
+      <TotalPts Name="PTS"/>
+      <Position Name="Pos"/>
+      <SaveMessage Name="League Information was saved!"/>
+    </League>
+
+    <Relations Name="Relations">
+      <Type Name="Type"/>
+      <Player Name="Player"/>
+      <Staff Name="Coach"/>
+      <Team Name="Team"/>
+      <Nation Name="Nation"/>
+      <Value Name="Value"/>
+      <LikesTeam Name="Likes Team"/>
+      <DislikesTeam Name="Dislikes Team"/>
+      <LikesPerson Name="Likes Person"/>
+      <DislikesPerson Name="Dislikes Person"/>
+      <LikesCountry Name="Formed at Country"/>
+      <FormedAtClub Name="Formed at Club"/>
+      <OtherNationality Name="Other Nationality"/>
+      <Rival Name="Rival"/>
+      <SaveMessage Name="Relations saved!"/>
+    </Relations>
+
+    <City Name="City">
+      <Information Name="Information"/>
+      <Name Name="City Name"/>
+      <ID Name="ID"/>
+      <Nation Name="Country"/>
+      <Latitude Name="Latitude"/>
+      <Longitude Name="Longitude"/>
+      <Atraction Name="Attraction"/>
+      <Altitude Name="Altitude"/>
+      <InhabintantsRange Name="Inhabitants Range">
+        <R0 Name="Not Set"/>
+        <R1 Name="0 - 1000"/>
+        <R2 Name="1001 - 2500"/>
+        <R3 Name="2501 - 5000"/>
+        <R4 Name="5001 - 10000"/>
+        <R5 Name="10001 - 25000"/>
+        <R6 Name="25001 - 50000"/>
+        <R7 Name="50001 - 100000"/>
+        <R8 Name="100001 - 250000"/>
+        <R9 Name="250001 - 500000"/>
+        <R10 Name="500001 - 1000000"/>
+        <R11 Name="1000001 - 2500000"/>
+        <R12 Name="2500001 - 5000000"/>
+        <R13 Name="5000001 - 10000000"/>
+        <R14 Name="10000001 - 20000000"/>
+        <R15 Name="20000001+"/>
+      </InhabintantsRange>
+      <SaveMessage Name="City saved!"/>
+      <ChangeCity Name="Change City"/>
+      <SearchCityMessage Name="Type the name of the city that you want to search for"/>
+    </City>
+
+    <Clausules Name="Clausules">
+      <Type Name="Type"/>
+      <Value Name="Value"/>
+      <MinimumFeeRelease Name="Minimum Release Fee"/>
+      <NonPromotionRelease Name="Non Promotion Release"/>
+      <RelegationRelease Name="Relegation Release"/>
+      <PromotionWageRisePercentage Name="Promotion Wage Rise"/>
+      <RelegationWageDropPercentage Name="Relegation Wage Drop"/>
+      <YearlyWageRisePercentage Name="Yearly Wage Rise"/>
+      <ManagerJobReleaseClausule Name="Manager/Coach Job Release"/>
+      <SaveMessage Name="Clausule saved!"/>
+    </Clausules>
+
+    <Sponsors Name="Sponsors">
+      <Type Name="Type"/>
+      <Value Name="Value"/>
+      <EndDate Name="Expire Date"/>
+      <KitSponsorship Name="Kit Sponsorship"/>
+      <StadiumSponsorship Name="Stadium Sponsorship"/>
+      <GeneralSponsorship Name="General Sponsorship"/>
+    </Sponsors>
+
+    <Debt Name="Outstanding Loans">
+      <Amount Name="Amount"/>
+      <From Name="From"/>
+      <EndDate Name="Expire Date"/>
+      <Bank Name="Bank"/>
+      <Chairman Name="Chairman"/>
+      <CompanyVoluntaryAgreement Name="Company Voluntary Agree"/>
+      <PlayersUnion Name="Players Union"/>
+      <StateLoan Name="State Loan"/>
+      <SupportersTrustLoan Name="Supporters Trust Loan"/>
+      <GiftLoan Name="Gift Loan"/>
+    </Debt>
+
+    <Knowledge Name="Knowledge">
+      <Value Name="Value"/>
+      <SaveMessage Name="Knowledge Information was saved!"/>
+    </Knowledge>
+
+    <FutureTransfer Name="Future Transfer">
+      <ToolbarIcon Name="Future Transfers"/>
+      <GroupBoxHeader Name="Future Transfer - Details"/>
+      <SellerClub Name="From"/>
+      <BuyerClub Name="To"/>
+      <Player Name="Player"/>
+      <Value Name="Transfer Fee"/>
+      <TransferDate Name="Transfer Date"/>
+      <ChangeBuyerClubTitle Name="Change the destination club"/>
+      <SearchClubMessage Name="Type the name of the club to search"/>
+      <SaveMessage Name="Future Transfer saved"/>
+    </FutureTransfer>
+
+    <RetireDates Name="Retire Date">
+      <ToolbarIcon Name="Retirements"/>
+      <GroupBoxHeader Name="Retire Date - Details"/>
+      <Player Name="Player"/>
+      <Date Name="Retire Date"/>
+      <SaveMessage Name="Player Retire date was saved."/>
+    </RetireDates>
+	
+	  <Languages Name="Languages">
+      <Language Name="Language"/>
+      <Value Name="Value"/>
+	  </Languages>
+  </Attributes>
+                
+  <SearchMessages>
+    <Nation>
+      <Message Name="Enter the name of the nation that you want to search for"/>
+      <Title Name="Search for a Nation"/>
+    </Nation>
+    <Club>
+      <Message Name="Enter the name of the club that you want to search for"/>
+      <Title Name="Search for a Club"/>
+    </Club>
+    <Person>
+      <Message Name="Enter the name of the person that you want to search for"/>
+      <Title Name="Searching Persons"/>
+    </Person>
+  </SearchMessages>
+
+  <!-- Filter Settings-->
+  <Filter Name="Filter">
+    <WindowName Name="Customize your search...."/>
+    <FilterEnable Name="Is Enable"/>
+    <FilterTypes Name="Search For:">
+      <Player Name="Players"/>
+      <PlayerStaff Name="Player Staff"/>
+      <Coach Name="Staff"/>
+      <Club Name="Clubs"/>
+    </FilterTypes>
+    <AddFilter Name="Add New Filter"/>
+    <ButtonSearch Name="Search"/>
+    <ButtonCancel Name="Cancel"/>
+    <Messages>
+      <Founded Name="The search result found, "/>
+      <NotFound Name="Nothing was found matching your criteria"/>
+      <PlayersErrorMessage Name=" players, do you want to add them all to your search list? This can take a while.."/>
+      <Warning Name="Warning"/>
+      <Information Name="Information"/>
+    </Messages>
+    <Settings Name="Filter Settings">
+      <PlayersColumns Name="Players Columns"/>
+      <StaffColumns Name="Coaches Columns"/>
+      <ClubsColumns Name="Clubs Columns"/>
+      <DisplayedColumns Name="Displayed Columns and order"/>
+      <AvaiableItems Name="Available Items"/>
+    </Settings>
+  </Filter>
+
+  <!--  Other Strings -->
+  <Common>
+    <Years Name="Years"/>
+    <SearchList Name="Search List"/>
+    <GameLoaded Name="Game was loaded"/>
+    <Yes Name="Yes"/>
+    <No Name="No"/>
+    <True Name="True"/>
+    <False Name="False"/>
+    <GreaterThanOrEqual Name="Greater Than"/>
+    <LessThanOrEqual Name="Less Than"/>
+    <Between Name="Between"/>
+    <Equal Name="Equal"/>
+    <NotEqual Name="Not Equal"/>
+    <Search Name="Search..."/>
+    <Export Name="Export"/>
+    <Import Name="Import"/>
+    <Options Name="Options"/>
+    <PlayerDialogFileType Name="FMRTE Player File"/>
+    <YouNeedToLoadYourSaveGame Name="First you need to load your save game in FM"/>
+    <FMNotDetected Name="FMRTE didnt detect FM/WSM 2009 running"/>
+    <GameNotLoaded Name="First you have to press the Load Game Button!"/>
+    <Information Name="Information"/>
+    <ERROR Name="Error"/>
+    <Unknown Name="Unknown"/>
+    <CopyUID Name="Copy Unique ID"/>
+    <UploadProfile Name="Upload Profile"/>
+    <WonderKid Name="Make WonderKid"/>
+    <AttributesReplaced Name="This action will replace the attributes of this player, once this is done FMRTE cannot get the old values back.
+So if you want to backup this player attributes, please Export it using the 'Export' button..
+
+Do you want to continue?"/>
+    <DontShowAgain Name="Dont show this message again"/>
+  </Common>
+
+  <HistoryPoints Name="History Points">
+    <CreateHistoryPoint Name="History Point"/>
+    <NewHistoryPoint Name="New History Point"/>
+    <Graph Name="Graph"/>
+    <Attributes Name="Attributes"/>
+    <AlreadyExists Name="There is already a History Point for this date. Do you want to replace it?"/>
+    <Warning Name="Warning"/>
+    <SaveMessage Name="New History Point(s) Created"/>
+  </HistoryPoints>
+  <!-- Editor Settings-->
+  <Settings>
+    <General Name="Editor Definitions">
+      <Language Name="Language"/>
+      <Author Name="Author"/>
+      <Version Name="Version"/>
+      <Contact Name="Contact"/>
+      <Desciption Name="Description"/>
+      <Currency Name="Currency"/>
+      <Restore Name="Restore Default Settings"/>
+      <RestoreButton Name="Restore"/>
+      <SaveMessage Name="Clubs Settings Saved"/>
+    </General>
+    <ClubSettings>
+      <PlayersList Name="Players Lists">
+        <DisplayItems Name="Displayed Items and Order"/>
+      </PlayersList>
+      <SaveMessage Name="Clubs Settings Saved"/>
+    </ClubSettings>
+  </Settings>
+
+  <Swap Name="Swap Players">
+    <Swap Name="Swap"/>
+    <From Name="From"/>
+    <With Name="With"/>
+    <ChooseAPlayer Name="Choose a Player to swap"/>
+    <SaveMessage Name="Both Players were swapped successfuly"/>
+    <ErrorMessage Name="An error occurred when swapping the players, please reload your game"/>
+    <ContractNeeded Name="The swap was aborted as both players must have a contract with some club."/>
+    <SearchPlayer Name="Select the player to be swapped"/>
+    <TypeNameOfPlayer Name="Type the name of the player to be swapped"/>
+    <GamerJobSwapped Name="Now you MUST Save your Game(with a different name in case any problem occours), and then load it again, to the changes to take effect"/>
+    <SwapStaff Name="Swap Staff"/>
+    <SwapStaffSearch Name="Search for the person that you want to swap with"/>
+    <GamersCanOnlyBeManagers Name="Gamers can only be Managers"/>
+    <OnlyBeNationalManagers Name="You can only make yourself manager of nationalteam"/>
+    <StaffWithSameJob Name="You can only swap staff members that have the same job"/>
+  </Swap>
+
+  <Shortlists Name="Shortlists">
+    <NewShortlist Name="New Shortlist"/>
+    <LoadShortlist Name="Load Shortlist"/>
+    <SaveAsShortlist Name="Save Shortlist as"/>
+    <ClearList Name="Clear this list"/>
+    <FilesDialogFileType Name="Shortlists Files"/>
+    <TotalPlayers Name="found"/>
+    <AddToNew Name="Add to new shortlist"/>
+    <Remove Name="Remove From Shortlist"/>
+    <AddToExisting Name="Add to Shortlist File"/>
+    <RecentlyUsed Name="Recently used shortlists"/>
+    <AddTo Name="Add to"/>
+  </Shortlists>
+
+  <JobType Name="JobType">
+    <Free Name="No Job"/>
+    <Coach Name="Coach"/>
+    <Chairman Name="Chairman"/>
+    <ManagingDirector Name="Managing Director"/>
+    <DirectorOfFootball Name="Director of Football"/>
+    <Director Name="Director"/>
+    <Physio Name="Physio"/>
+    <Scout Name="Scout"/>
+    <Manager Name="Manager"/>
+    <AstManager Name="Ast. Manager"/>
+    <FitnessCoach Name="Fitness Coach"/>
+    <GKCoach Name="GK Coach"/>
+    <YouthCoach Name="Youth Coach"/>
+    <FirstTeamCoach Name="First Team Coach"/>
+    <GeneralManager Name="General Manager"/>
+  </JobType>
+
+  <Menus>
+    <CopyToClipBoard Name="Copy Name to Clipboard"/>
+    <SwapNationalTeamJob Name="Swap National Team Job"/>
+    <SwapClubJob Name="Swap Club Job"/>
+  </Menus>
+
+  <StaffLists>
+    <Options Name="Contract Options"/>
+    <Renew Name="Renew for 4 Years"/>
+    <Expire Name="Make it Expire"/>
+    <OneMoreYear Name="+1 Year"/>
+    <OneLessYear Name="-1 Year"/>
+    <RenewMessage Name="All Contracts were renewed for more 4years!"/>
+    <ExpireMessage Name="All Contracts are expired!"/>
+    <OneMoreYearMessage Name="All contracts were renewed for one more year"/>
+    <OneLessYearMessage Name="All contracts expire date was decreased for one year"/>
+  </StaffLists>
+
+  <CloneCenter Name="Clone Center">
+    <PlayersToReplace Name="Players to Replace"/>
+    <AttributesNotToClone Name="Attributes not to clone"/>
+    <SearchPlayerTitle Name="Clone Center - Add Player To be Replaced"/>
+    <SearchPlayer Name="Enter the name of the player you want to replace"/>
+    <CloneFinished Name="All the players on the list were successfully cloned"/>
+  </CloneCenter>
+
+  <MiniFMRTE Name="mini FMRTE">
+    <Player>
+      <IsRegen Name="Regen"/>
+      <InternationalRetirement Name="Retired From Int Foot."/>
+      <DeclaredForNation Name="Declared for Nation"/>
+      <UID Name="ID"/>
+      <CityOfBirth Name="City Of Birth"/>
+      <DisplayedName Name="Name"/>
+      <FirstName Name="F.Name"/>
+      <LastName Name="L.Name"/>
+      <Nickname Name="Nickname"/>
+      <IsInjured Name="Inj."/>
+      <IsBanned Name="Ban."/>
+      <CA Name="CA"/>
+      <PA Name="PA"/>
+      <Value Name="Val"/>
+      <AskValue Name="A.Val"/>
+      <Born Name="Born"/>
+      <Age Name="Age"/>
+      <Fitness Name="Fitness"/>
+      <Condition Name="Condition"/>
+      <Jadeness Name="Jadedness"/>
+      <IntCaps Name="Int.Caps"/>
+      <IntGoals Name="Int.Goals"/>
+      <U21Caps Name="U21.Caps"/>
+      <U21Goals Name="U21.Goals"/>
+      <Height Name="Height"/>
+      <Weight Name="Weight"/>
+      <Morale Name="Morale"/>
+      <AllNames Name="All Names"/>
+      <WorldReputation Name="WRep."/>
+      <CurrentReputation Name="CRep."/>
+      <HomeReputation Name="HRep."/>
+      <HasContract Name="Has Contract"/>
+      <HasLoanContract Name="Has Loan Contract"/>
+      <PreferedMoves Name="Pref Moves"/>
+    </Player>
+    <PlayerRating Name="Rating">
+      <ActualRating Name="Actual Rating"/>
+      <PotentialRating Name="Potential Rating"/>
+      <ActualBestPos Name="Best Position"/>
+      <PotentialBestPos Name="Pot. Best Position"/>
+      <Weight Name="Weight"/>
+      <Settings Name="Rating Settings"/>
+      <Overview Name="Rating System"/>
+      <DialogFileType Name="FMRTE - Rating File"/>
+      <SaveMessage Name="Rating Settings saved!"/>
+    </PlayerRating>
+    <Contract Name="Contract">
+      <AppearanceBonus Name="Appearance Bonus"/>
+      <Club Name="Club"/>
+      <ContractExpiryDate Name="Expire Date"/>
+      <ContractStarted Name="Started"/>
+      <GoalBonus Name="Goal Bonus"/>
+      <CleanSheetBonus Name="Clean Sheet Bonus"/>
+      <WagePerWeek Name="Wages"/>
+      <ContractType Name="Type"/>
+      <TeamStatus Name="Team Status">
+        <Indispensable Name="Indispensable"/>
+        <FirstTeam Name="First Team"/>
+        <SquadRotation Name="Squad Rotation"/>
+        <Backup Name="Backup"/>
+        <HotProspect Name="Hot Prospect"/>
+        <DecentYoung Name="Decent Young"/>
+        <NotNeeded Name="Not Needed"/>
+      </TeamStatus>
+      <Unhappiness Name=""/>
+      <TransferStatus Name="Transfer/Loan Status">
+        <None Name="None"/>
+        <Listed Name="Listed"/>
+        <ByRequest Name="By request"/>
+        <NotForSell Name="Not for sell"/>
+        <NotForLoan Name="Not for Loan"/>
+      </TransferStatus>
+      <AgreedPrice Name="Agreed Price"/>
+      <SquadNumber Name="Number"/>
+    </Contract>
+    <LoanContract Name="Loan Contract">
+      <AppearanceBonus Name="Appearance Bonus"/>
+      <Club Name="Club"/>
+      <ContractExpiryDate Name="Expire Date"/>
+      <ContractStarted Name="Started"/>
+      <GoalBonus Name="Goal Bonus"/>
+      <WagePerWeek Name="Wages"/>
+      <ContractType Name="Type"/>
+      <AgreedPrice Name="Agreed Price"/>
+    </LoanContract>
+    <Nation Name="Nation">
+      <Overview Name="Overview"/>
+      <ID Name="Nation ID"/>
+      <Name Name="Nation Name"/>
+      <Reputation Name="Reputation"/>
+      <Capital Name="Capital"/>
+      <Continent Name="Continent"/>
+      <Importance Name="Importance">
+        <VeryImportant Name="Very Important"/>
+        <Important Name="Important"/>
+        <Unimportant Name="Unimportant"/>
+        <Useless Name="Useless"/>
+      </Importance>
+      <Development Name="Development">
+        <Developed Name="Developed"/>
+        <Developing Name="Developing"/>
+        <ThirdWorld Name="Third World"/>
+      </Development>
+      <Economy Name="Economy"/>
+      <EuroMember Name="EU Member"/>
+      <YearsToGainNationality Name="Years to Gain Nationality"/>
+      <FIFAPosition Name="FIFA Position"/>
+      <FIFAScore Name="FIFA Score"/>
+      <LeagueImportancy Name="League Importance"/>
+      <SaveMessage Name="Nation saved!"/>
+    </Nation>
+    <GoalKeeperAttributes Name="GK Attributes">
+      <AerialAbility Name="Aerial Ability"/>
+      <CommandOfArea Name="Command Of Area"/>
+      <Communication Name="Communication"/>
+      <Eccentricity Name="Eccentricity"/>
+      <Handling Name="Handling"/>
+      <Kicking Name="Kicking"/>
+      <OneOnOnes Name="One On Ones"/>
+      <Reflexes Name="Reflexes"/>
+      <RushingOut Name="Rushing Out"/>
+      <TendencyToPunch Name="Tendency To Punch"/>
+      <Throwing Name="Throwing"/>
+    </GoalKeeperAttributes>
+    <MentalAttributes Name="Mental Attributes">
+      <Aggression Name="Aggression"/>
+      <Anticipation Name="Anticipation"/>
+      <Bravery Name="Bravery"/>
+      <Composure Name="Composure"/>
+      <Concentration Name="Concentration"/>
+      <Creativity Name="Creativity"/>
+      <Decisions Name="Decisions"/>
+      <Determination Name="Determination"/>
+      <Flair Name="Flair"/>
+      <Influence Name="Influence"/>
+      <OffTheBall Name="Off The Ball"/>
+      <Positioning Name="Positioning"/>
+      <Teamwork Name="Teamwork"/>
+      <Workrate Name="Workrate"/>
+    </MentalAttributes>
+    <PhysicalAttributes Name="Physical Attributes">
+      <Acceleration Name="Acceleration"/>
+      <Agility Name="Agility"/>
+      <Balance Name="Balance"/>
+      <Jumping Name="Jumping"/>
+      <LeftFoot Name="Left Foot"/>
+      <NaturalFitness Name="Natural Fitness"/>
+      <Pace Name="Pace"/>
+      <RightFoot Name="Right Foot"/>
+      <Stamina Name="Stamina"/>
+      <Strength Name="Strength"/>
+    </PhysicalAttributes>
+    <HiddenAttributes Name="Hidden Attributes">
+      <Consistency Name="Consistency"/>
+      <Dirtiness Name="Dirtiness"/>
+      <ImportantMatches Name="Important Matches"/>
+      <InjuryProness Name="Injury Proneness"/>
+      <Versatility Name="Versatility"/>
+    </HiddenAttributes>
+    <TechnicalAttributes Name="Technical Attributes">
+      <Corners Name="Corners"/>
+      <Crossing Name="Crossing"/>
+      <Dribbling Name="Dribbling"/>
+      <Finishing Name="Finishing"/>
+      <FirstTouch Name="First Touch"/>
+      <Freekicks Name="Freekicks"/>
+      <Heading Name="Heading"/>
+      <LongShots Name="Longshots"/>
+      <Longthrows Name="Longthrows"/>
+      <Marking Name="Marking"/>
+      <Passing Name="Passing"/>
+      <PenaltyTaking Name="Penalty Taking"/>
+      <Tackling Name="Tackling"/>
+      <Technique Name="Technique"/>
+    </TechnicalAttributes>
+    <PersonalityAttributes Name="Personality Attributes">
+      <Adaptability Name="Adaptability"/>
+      <Ambition Name="Ambition"/>
+      <Loyalty Name="Loyalty"/>
+      <Pressure Name="Pressure"/>
+      <Professional Name="Professional"/>
+      <Sportsmanship Name="Sportsmanship"/>
+      <Temperament Name="Temperament"/>
+      <Controversy Name="Controversy"/>
+    </PersonalityAttributes>
+    <Positions Name="Positions">
+      <FreeRole Name="Free Role"/>
+      <Attacker Name="Attacker" Small="S"/>
+      <AttackingMidfielder Name="Attacking Midfielder" Small="AM"/>
+      <Midfielder Name="Midfielder" Small="M"/>
+      <DefensiveMidfielder Name="Defensive Midfielder" Small="DM"/>
+      <Defender Name="Defender" Small="D"/>
+      <Sweeper Name="Sweeper" Small="SW"/>
+      <WingBack Name="WingBack" Small="WB"/>
+      <Goalkeeper Name="GoalKeeper" Small="GK"/>
+      <Left Name="Left" Small="L"/>
+      <Centre Name="Center" Small="C"/>
+      <Right Name="Right" Small="R"/>
+      <PositionsDesc Name="Positions"/>
+    </Positions>
+    <NewPositions Name="New Positions">
+      <AttackerCentral Name="Attacker Center"/>
+      <AttackingMidCentral Name="Attacking Mid. Center"/>
+      <AttackingMidLeft Name="Attacking Mid. Left"/>
+      <AttackingMidRight Name="Attacking Mid. Right"/>
+      <DefenderCentral Name="Defender Center"/>
+      <DefenderLeft Name="Defender Left"/>
+      <DefenderRight Name="Defender Right"/>
+      <DefensiveMidfielderCentral Name="Defensive Midfielder Center"/>
+      <MidfielderCentral Name="Midfielder Center"/>
+      <MidfielderLeft Name="Midfielder Left"/>
+      <MidfielderRight Name="Midfielder Right"/>
+      <WingBackLeft Name="Wingback Left"/>
+      <WingBackRight Name="Wingback Right"/>
+    </NewPositions>
+    <!-- Staff zone-->
+    <Staff>
+      <IsRegen Name="Regen"/>
+      <Information Name="Information"/>
+      <DisplayedName Name="Name"/>
+      <FirstName Name="First Name"/>
+      <LastName Name="Last Name"/>
+      <NickName Name="Nickname"/>
+      <Age Name="Age"/>
+      <Born Name="Born"/>
+      <CityOfBirth Name="City"/>
+      <CA Name="Current Ability"/>
+      <PA Name="Potential Ability"/>
+      <IntCaps Name="Int.Caps"/>
+      <IntGoals Name="Int.Goals"/>
+      <U21Caps Name="U21.Caps"/>
+      <U21Goals Name="U21.Goals"/>
+      <ID Name="ID"/>
+      <WorldReputation Name="World Rep."/>
+      <CurrentReputation Name="Current Rep."/>
+      <HomeReputation Name="Home Rep."/>
+      <HasContract Name="Has Contract"/>
+      <ContractJob Name="Job"/>
+      <Team Name="Team"/>
+      <NationalTeamJob Name="National Job"/>
+      <NationalTeam Name="National Team"/>
+    </Staff>
+    <StaffRating Name="Training Rating">
+      <Strength Name="Strength"/>
+      <Aerobic Name="Aerobic"/>
+      <Goalkeeping Name="Goalkeeping"/>
+      <Tactics Name="Tactics"/>
+      <BallControl Name="Ball Control"/>
+      <Defending Name="Defending"/>
+      <Attacking Name="Attacking"/>
+      <Shooting Name="Shooting"/>
+      <SetPieces Name="Set Pieces"/>
+    </StaffRating>
+    <ChairmanAttributes Name="Chairman Attributes">
+      <Business Name="Business"/>
+      <Interference Name="Interference"/>
+      <Patience Name="Patience"/>
+      <Resources Name="Resources"/>
+    </ChairmanAttributes>
+    <CoachingAttributes Name="Coaching Attributes">
+      <Attacking Name="Attacking"/>
+      <Defending Name="Defending"/>
+      <Fitness Name="Fitness"/>
+      <Goalkeepers Name="Goalkeepers"/>
+      <Mental Name="Mental"/>
+      <Player Name="Player"/>
+      <Tactical Name="Tactical"/>
+      <Technical Name="Technical"/>
+      <ManManagement Name="Man Management"/>
+      <WorkingWithYoungsters Name="Working With Youngsters"/>
+    </CoachingAttributes>
+    <StaffMentalAttributes Name ="Mental Attributes">
+      <Adaptability Name="Adaptability"/>
+      <JudgingPlayerAbility Name="Judging CA"/>
+      <JudgingPlayerPotential Name="Judging PA"/>
+      <LevelOfDiscipline Name="Level of Discipline"/>
+      <Motivating Name="Motivating"/>
+      <Physiotherapy Name="Physiotherapy"/>
+      <TacticalKnowledge Name="Tactical Knowledge"/>
+    </StaffMentalAttributes>
+    <StaffPersonality Name="Personality">
+      <Adaptability Name="Adaptability"/>
+      <Ambition Name="Ambition"/>
+      <Controversy Name="Controversy"/>
+      <Determination Name="Determination"/>
+      <Loyalty Name="Loyalty"/>
+      <Pressure Name="Pressure"/>
+      <Professionalism Name="Professionalism"/>
+      <Sportsmanship Name="Sportsmanship"/>
+      <Temperament Name="Temperament"/>
+    </StaffPersonality>
+    <NonTacticalAttributes Name="Non Tactical Attributes">
+      <BuyingPlayers Name="Buying Players"/>
+      <HardnessOfTraining Name="Hardness Of Training"/>
+      <MindGames Name="MindGames"/>
+      <SquadRotation Name="Squad Rotation"/>
+    </NonTacticalAttributes>
+    <RolesAttributes Name="Roles Attributes">
+      <AssistantManager Name="Assistant Manager"/>
+      <Coach Name="Coach"/>
+      <FitnessCoach Name="Fitness Coach"/>
+      <GoalkeepingCoach Name="Goalkeeping Coach"/>
+      <Manager Name="Manager"/>
+      <Physio Name="Physio"/>
+      <Scout Name="Scout"/>
+    </RolesAttributes>
+    <TacticalAttributes Name="Tactical Attributes">
+      <Attacking Name="Attacking"/>
+      <Depth Name="Depth"/>
+      <Directness Name="Directness"/>
+      <Flamboyancy Name="Flamboyancy"/>
+      <Flexibility Name="Flexibility"/>
+      <FreeRoles Name="Free Roles"/>
+      <Marking Name="Marking"/>
+      <OffSide Name="OffSide"/>
+      <Pressing Name="Pressing"/>
+      <SittingBack Name="Sitting Back"/>
+      <Tempo Name="Tempo"/>
+      <UseOfPlaymaker Name="Use Of Playmaker"/>
+      <UseOfSubstitutions Name="Use Of Substitutions"/>
+      <Width Name="Width"/>
+    </TacticalAttributes>
+    <GamerMentalAttributes Name="Mental Attributes">
+      <HandsOnApproach Name="Hands On Approach"/>
+      <DomesticPlayerBias Name="Domestic Player Bias"/>
+      <TacticalConsistency Name="Tactical Consistency"/>
+      <ClubPlayerLoyalty Name="Club/Player Loyalty"/>
+      <SquadDiscipline Name="Squad Discipline"/>
+      <FinancialControl Name="Financial Control"/>
+    </GamerMentalAttributes>
+    <Config>
+      <Edit Name="Edit"/>
+      <AddColumn Name="Add Col"/>
+      <RemColumn Name="Rem Col"/>
+      <AddRow Name="Add Line"/>
+      <RemRow Name="Rem Line"/>
+      <SaveChanges Name="Save Changes"/>
+    </Config>
+  </MiniFMRTE>
+
+  <FMVersionSelect Name="Select your game Version">
+    <Info Name="FMRTE detected that FM/WSM is running, but FMRTE was unable to detect the game version
+Please select your game version."/>
+    <GameVersion Name="Game Version"/>
+    <Warning Name="Please note that if you select a wrong Game Version FMRTE will load the wrong data.
+And it could make your game crash. So make sure that you select your game version.
+
+Note: If your game version doesnt appear in that list, then FMRTE doesnt support your game version."/>
+    <Versions>
+      <FM_9_3_1_88284 Name="FM 2009 - 9.3.1 88284"/>
+      <FM_9_3_36289 Name="FM 2009 - 9.3 36289"/>
+      <FM_9_2_30301 Name="FM 2009 - 9.2 30301"/>
+      <FM_9_1_26064 Name="FM 2009 - 9.1 26064"/>
+      <WSM_9_3_1_88284 Name="WSM 2009 - 9.3.1 88284"/>
+      <WSM_9_3_36301 Name="WSM 2009 - 9.3 36301"/>
+      <WSM_9_2_30301 Name="WSM 2009 - 9.2 30301"/>
+      <WSM_9_1_26584 Name="WSM 2009 - 9.1 26584"/>
+      <WSM_9_1_26491 Name="WSM 2009 - 9.1 26491"/>
+    </Versions>
+  </FMVersionSelect>
+
+  <Tactics Name="Tactics">
+    <Rating Name="Rating"/>
+    <TopFormations Name="Top Formations"/>
+    <Positions Name="Positions"/>
+    <MinCondition Name="Min. Condition"/>
+  </Tactics>
+  
+  <AutoUpdate>
+    <Message Name="There is a new version of FMRTE (v.@#VERSION#@) avaiable to download.@#NEWLINE#@Do you want to download it now?"/>
+    <WindowTitle Name="New version Avaiable"/>
+  </AutoUpdate>
+
+  <ToolTips>
+    <TitleBar>
+      <HomePage Name="Visit FMRTE Home Page"/>
+      <OnlineNews Name="FMRTE Online - News (0)"/>
+      <OnlineHelp Name="Online Help"/>
+      <Donate Name="Donate"/>
+      <FutureTransfers Name="View Future Transfers"/>
+      <ShowRetirements Name="View Players Retirements"/>
+      <Filter Name="Search Filter"/>
+      <MassEdit Name="Mass Edit"/>
+      <Options Name="FMRTE Options"/>
+      <PresetManager Name="Preset Manager"/>
+      <LoadGame Name="Load the game data.."/>
+      <CurrentScreen Name="Shows in the editor the same person/club that you are seing in game"/>
+      <SaveButton Name="Save changes..."/>
+      <Favorites Name="Quick links"/>
+    </TitleBar>
+    <ScreenShot Name="Take a Screenshot..."/>
+    <MiniFMRTE Name="Show/Hide mini FMRTE"/>
+    <CloseFMRTE Name="Closes FMRTE"/>
+    <MinimizeFMRTE Name="Minimizes FMRTE"/>
+    <MaximizeFMRTE Name="Maximize"/>
+  </ToolTips>
+
+  <Skins Name="Skins">
+  	<Skin Name="Skin"/>
+    <Author Name="Author"/>
+    <Version Name="Version"/>
+    <Contact Name="Contact"/>
+    <Preview Name="Preview"/>
+  </Skins>
+
+  <TransferCenter Name="Transfer Center">
+    <TransferProposal Name="Transfer Proposals">
+      <ProposalInfo Name="Information">
+        <To Name="To"/>
+        <From Name="From"/>
+        <Status Name="Status"/>
+        <Value Name="Value"/>
+        <Type Name="Type"/>
+        <Person Name="Person"/>
+      </ProposalInfo>
+      <TransferType>
+        <Transfer Name="Transfer"/>
+        <Loan Name="Loan"/>
+      </TransferType>
+    </TransferProposal>
+  </TransferCenter>
+
+  <PresetManager Name="Preset Manager">
+    <ContextMenu>
+      <Presets Name="Presets..."/>
+      <Apply Name="Apply "/>
+      <Run Name="Run "/>
+      <CustomPresets Name="Custom Presets"/>
+    </ContextMenu>
+    <AvaiablePresets Name="Avaiable Presets"/>
+    <PresetInformation Name="Preset Information">
+      <CommandName Name="Command Name"/>
+      <Category Name="Category"/>
+      <Registered Name="Is Registered?"/>
+      <ButtonNewCategory Name="New Category"/>
+      <Actions Name="Actions executed in this Preset">
+        <ObjectID Name="Object ID"/>
+        <ObjectType Name="Object Type"/>
+        <Attribute Name="Attribute"/>
+        <TeamNumber Name="Team Number"/>
+        <Value Name="Value"/>
+        <ButtonAdd Name="Add"/>
+        <ButtonRemove Name="Remove"/>
+        <ButtonSave Name="Save"/>
+      </Actions>
+    </PresetInformation>
+    <PresetOptions Name="Preset Options">
+      <NewPreset Name="New Preset"/>
+      <ButtonNewPreset Name="New Preset"/>
+      <ButtonLoad Name="Load from file"/>
+      <ButtonSave Name="Save"/>
+    </PresetOptions>
+    <ButtonOK Name="OK"/>
+  </PresetManager>
+
+  <StatusBar>
+    <IngameDate Name="Ingame Date: "/>
+    <SaveGameID Name="Save Game ID: "/>
+    <Humans Name=" - Human Players: "/>
+    <Players Name=" - Players: "/>
+    <Staff Name=" - Staff Members: "/>
+    <Teams Name=" - Teams: "/>
+    <Nations Name="Nations"/>
+    <Skin Name=" Skin: "/>
+  </StatusBar>
+
+  
+  <WonderKidGenerator Name="Wonder Kid Generator">
+    <Position Name="Position"/>
+    <Attributes Name="Attributes"/>
+    <AttributesList Name="Attributes List"/>
+    <SpecialAttributes Name="Special Attributes"/>
+    <AdditionalAttributes Name="Additional Attributes"/>
+    <NormalAttributes Name="Normal Attributes"/>
+    <Probabilities Name="Probabilities">
+      <Range1 Name="Attribute Range 0-5 Prob:"/>
+      <Range2 Name="Attribute Range 6-8 Prob:"/>
+      <Range3 Name="Attribute Range 9-11 Prob:"/>
+      <Range4 Name="Attribute Range 12-14 Prob:"/>
+      <Range5 Name="Attribute Range 15-18 Prob:"/>
+      <Range6 Name="Attribute Range 19-20 Prob:"/>
+      <Normal Name="Normal Attributes - Probabilities">
+        <Description Name="Those probabilities are for all the other attributes that are not specific for the player position"/>
+      </Normal>
+      <Special Name="Special Attributes - Probabilities">
+        <Description Name="Those probabilities will be used to generate the most important attributes for the player position"/>
+      </Special>
+      <Additional Name="Additional Attributes - Probabilities">
+        <Description Name="Those probabilities will be used to generate attributes that are important but not that important as Key attributes for the player position"/>
+      </Additional>
+    </Probabilities>
+    <SaveMessage Name="Wonder Kid Generator Settings were saved.."/>
+  </WonderKidGenerator>
+</MainWindow>

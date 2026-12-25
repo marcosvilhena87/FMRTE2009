@@ -1,0 +1,1811 @@
+<MainWindow xmlns="">
+  <!--  Information about this language and the author of this translation file -->
+  <LangInfo>
+    <AuthorName Name="Martijn van Elst"/>
+    <Version Name="3.0"/>
+    <Contact Name="dutchfmrte@hotmail.com"/>
+    <LangName Name="Dutch"/>
+  </LangInfo>
+
+    <!--  Main Window toolbar icons and buttons texts -->
+  <Toolbar>
+    <Buttons>
+      <LoadGame Name="Laad Spel"/>
+      <CurrentScreen Name="Huidig Scherm"/>
+      <Options Name="Opties"/>
+      <Donate Name="Doneer"/>
+      <SaveChanges Name="Opslaan"/>
+      <Favorites Name="Favorieten"/>
+    </Buttons>
+  </Toolbar>
+
+  <!-- Main Window tabControl -->
+  <MainTabControl>
+    <SearchTab Name="Zoek Resultaten"/>
+  </MainTabControl>
+
+  <EditorInfo>
+    <SupportedVersion ID="3.0.050"/>
+  </EditorInfo>
+  <!-- Search Screen text -->
+  <SearchScreen>
+    <Results CitiesFounded="Stad - " StaffFounded="Technische Staf - " PlayersFounded="Spelers - " NationsFounded="Landen - " TeamsFounded="Clubs - " Matches="Zoekresultaten"/>
+    <FreePlayer Name="Transfervrije Spelers"/>
+    <FreeStaff Name="Transfervrije Technische Staf"/>    
+    <ContractExpired Name="Afgelopen"/>
+    <ContractExpiring6Mon Name="Loopt af binnen 6 maanden"/>
+    <ContractExpiring1Year Name="Loopt af binnen 1 jaar"/>
+    <TeamStatusTransferListed Name="Op Transferlijst"/>
+    <TeamStatusListedForLoan Name="Mag verhuurd worden"/>
+    <EUNational Name="EU Nationaal"/>
+    <IntCaps Name="Int Caps"/>
+    <IntGoals Name="Int Goals"/>
+    <Feet Name="Feet"/>
+    <AgeAverage Name="Gemiddelde Leeftijd"/>
+    <Tabs>
+      <Players>
+        <General Name="Algemeen"/>
+        <Contract Name="Contract"/>
+        <TechnicalGK Name="Technisch/Gk"/>
+        <Mental Name="Mentale Eigenschappen"/>
+        <Physical Name="Fysiek/Verborgen"/>
+      </Players>
+      <Staff>
+        <General Name="Algemeen"/>
+        <CoachingMental Name="Trainen/Mentaal"/>
+        <Tactical Name="Tactisch/Niet Tactisch"/>
+        <Others Name="Anders"/>
+      </Staff>
+    </Tabs>
+    <PlayerFilter Name="FMRTE - Speler Filter Type"/>
+    <StaffFilter Name="FMRTE - Technische Staf Filter Type"/>
+    <ClubFilter Name="FMRTE - Club Filter Type"/>
+    <LoadFilter Name="Laad"/>
+    <SaveFilter Name="Opslaan"/>
+    <ClearFilter Name="Leeg"/>
+    <FilterButton Name="Filter Opties"/>
+  </SearchScreen>
+
+  <MassEdit Name="Mass Edit">
+    <WindowTitle Name="Massa Editor"/>
+    <MatchCAPA Name="Zet CA gelijk aan PA"/>
+    <ApplyTo Name="Toekennen aan"/>
+    <PressToFilter Name="Klik hier om te filteren"/>
+    <Apply Name="Bevestigen"/>
+    <Players Name="Spelers"/>
+    <Staff Name="Technische Staf"/>
+    <Clubs Name="Clubs"/>
+    <ListEmpty Name="De filter resultaten zijn leeg. Druk eerst op de filter knop"/>
+    <AreYouSure Name="Weet je het zeker? Maak eerst een backup van je SaveGame want deze actie kan niet meer ongedaan worden gemaakt."/>
+    <OperationFinished Name="De Massa Editor is voltooid, Veel plezier"/>
+    <ERROR Name="Error"/>
+    <INFO Name="Informatie"/>
+    <WARNING Name="Waarschuwing"/>
+  </MassEdit>
+  
+  <!--  TreeView Items  -->
+  <TreeView>
+    <!-- Intro Tree Items -->
+    <Intro Name="FM - InGame Editor">
+      <Information Name="Informatie"/>
+      <Contributions Name="Bijdrage"/>
+    </Intro>
+
+    <!-- Settings Tree Items -->
+    <Settings Name="Instellingen">
+      <General Name="Algemeenl"/>
+      <ClubSettings Name="Club Instellingen"/>
+    </Settings>
+
+    <!-- Player Tree Items -->
+    <Player Name="Speler">
+      <Information Name="Informatie"/>
+      <Positions Name="Positie"/>
+      <PreferedMoves Name="Favoriete Acties"/>
+      <Contract Name="Contract"/>
+      <Relations Name="Relaties"/>
+      <ScoutInfo Name="Scout Informatie"/>
+      <GeneralRating Name="Algemene Waardering"/>
+      <PositionalRating Name="Positionele Waardering"/>
+      <Swap Name="Wissel Speler"/>
+    </Player>
+
+    <!-- Staff Tree Items -->
+    <Staff Name="Technische Staf">
+      <Information Name="Informatie"/>
+      <CoachAttributes Name="Trainer Eigenschappen"/>
+      <Contract Name="Contract"/>
+      <Relations Name="Relaties"/>
+    </Staff>
+
+    <!-- Club Tree Items -->
+    <Club Name="Club">
+      <Information Name="Informatie"/>
+      <Finances Name="Financien"/>
+      <Teams Name="Teams"/>
+      <!-- Team Type -->
+      <Team0 Name="Eerste Elftal"/>
+      <Team1 Name="Reserve"/>
+      <Team3 Name="B"/>
+      <Team9 Name="Onder 23"/>
+      <Team10 Name="Onder 21"/>
+      <Team11 Name="Onder19"/>
+      <Team12 Name="Onder18"/>
+      <Team13 Name="C"/>
+      <Team18 Name="Onder20"/>
+      <TeamUnknown Name="Onbekend"/>
+    </Club>
+  </TreeView>
+
+  <!--  Player Information Screen  -->
+  <PlayerInformation>
+    <ChangeNames>
+      <ChangeFirstName Name="Verander Voornaam"/>
+      <ChangeLastName Name="Verander Achternaam"/>
+      <ChangeCommonName Name="Verander Bijnaam"/>
+      <SearchPlayersNamesMessage Name="Type de naam in waarin je het wilt veranderen"/>
+    </ChangeNames>
+    <PersonalDetails Name="Persoonlijke Details">
+      <Attributes>
+        <FirstName Name="Voornaam"/>
+        <LastName Name="Achternaam"/>
+        <CommonName Name="Bijnaam"/>
+        <Nationality Name="Nationaliteit"/>
+        <Born Name="Geboortedatum"/>
+        <Height Name="Lengte"/>
+        <Weight Name="Gewicht"/>
+        <Value Name="Waarde"/>
+         <HairSkinColour Name="Haar/HuidKleur"/>
+	   <UID Name="Unieke ID"/>
+   <DaysInCountry Name="Dagen In Huidig Land"/>
+        <AskValue Name="Vraag Waarde"/>
+        <IntCapsGoals Name="Int Caps/Goals"/>
+        <SubCapsGoals Name="Sub Caps/Goals"/>
+        <LeftFoot Name="Linker Voet"/>
+        <RightFoot Name="Rechter Voet"/>
+        <ShowGKAttributes Name="Toon GK Eigenschappen"/>
+      </Attributes>
+      <Details Name="Details">
+        <MatchExercise Name="Wedstrijd Ritme"/>
+        <Morale Name="Moraal"/>
+        <Jadeness Name="Vermoeid"/>
+        <Fitness Name="Fitnes"/>
+        <Injury Name="Geblesseerd"/>
+        <Banned Name="Geschorst"/>
+        <CurrentRating Name="Huidige Waardering"/>
+        <PotentialRating Name="Potentiele Waardering"/>
+      </Details>
+    </PersonalDetails>
+    <Presets Name="Snelkeuze">
+      <Legend Name="Legende"/>
+      <WorldClass Name="Wereldklasse"/>
+      <International Name="Internationaal"/>
+      <Pro Name="Professioneel"/>
+      <Average Name="Gemiddeld"/>
+      <Poor Name="Slecht"/>
+      <VeryPoor Name="Zeer Slecht"/>
+      <Plus Name="+1"/>
+      <Minus Name="-1"/>
+    </Presets>
+    <SaveMessage Name="Speler Informatie Is Opgeslagen"/>
+  </PlayerInformation>
+
+  <!--  Scout General Positions  -->
+  <Scout>
+    <GeneralPositions>
+      <Overview Name="Overzicht">
+        <GoalKeeper Name="Doelman"/>
+        <Sweeper Name="Laatste Man"/>
+        <CenterBack Name="Centrale Verdediger"/>
+        <FullBack Name="Verdediger"/>
+        <WingBack Name="Vleugel Verdediger"/>
+        <DefensiveMidfielder Name="Verdedigende Middenvelder"/>
+        <Midfielder Name="Middenvelder"/>
+        <AtackingMidfielder Name="Aanvallende Middenvelder"/>
+        <Winger Name="Vleugelspeler"/>
+        <FastStriker Name="Snelle Spits"/>
+        <TargetStriker Name="Balvaste Spits"/>
+      </Overview>
+      <Current Name="Huidig"/>
+      <Potential Name="Potentieel"/>
+    </GeneralPositions>
+  </Scout>
+
+  <!--  Player Positions  -->
+  <PlayerPositions Name="Posities">
+    <GK Name="Doelman"/>
+    <SW Name="Laatste Man"/>
+    <DEF Name="Verdediger"/>
+    <WB Name="Vleugelverdediger"/>
+    <DM Name="Verdedigende Middenvelder"/>
+    <MID Name="Middenvelder"/>
+    <AM Name="Aanvallende Middenvelder"/>
+    <FREEROLE Name="Vrije Rol"/>
+    <ATC Name="Aanvaller"/>
+    <RightSide Name="Rechter Kant"/>
+    <LeftSide Name="Linker Kant"/>
+    <CenterSide Name="Centrale Speler"/>
+    <SaveMessage Name="Speler Positie Is Opgeslaagd"/>
+  </PlayerPositions>
+  <!-- New Positions -->
+  <PlayerNewPositions Name="Nieuwe Positie">
+    <DL Name="Linker Verdediger"/>
+    <DC Name="Centrale Verdediger"/>
+    <DR Name="Rechter Verdediger"/>
+    <DM Name="Verdedigende Middenvelder"/>
+    <ML Name="Linker Middenvelder"/>
+    <MC Name="Centrale middenvelder"/>
+    <MR Name="Rechter Midfielder"/>
+    <AML Name="Aanvallende Linker Middenvelder"/>
+    <AMC Name="Aanvallende Centrale Middenvelder"/>
+    <AMR Name="Aanvallende Rechter Middenvelder"/>
+    <ST Name="Aanvaller"/>
+    <WBL Name="Linker Vleugel Verdediger"/>
+    <WBR Name="Rechter Vleugel Verdediger"/>    
+  </PlayerNewPositions>
+
+  <!--  Player Technical Attributes  -->
+  <TechnicalAttributes Name="Technische Eigenschappen">
+    <Crossing Name="Voorzetten"/>
+    <Dribbling Name="Dribbelen"/>
+    <Finishing Name="Afmaken"/>
+    <Heading Name="Koppen"/>
+    <LongShots Name="Afstandsschoten"/>
+    <Marking Name="Mandeking"/>
+    <Passing Name="Passen"/>
+    <Tackling Name="Tackelen"/>
+    <FirstTouch Name="Balaanname"/>
+    <Technique Name="Techniek"/>
+    <Penalty Name="Strafschoppen"/>
+    <Corner Name="Hoekschoppen"/>
+    <SetPieces Name="Vrije Trappen"/>
+    <LongThrows Name="Verre Inworpen"/>
+  </TechnicalAttributes>
+
+  <!--  Player GK Attributes  -->
+  <GKAttributes Name="Doelmannen Eigenschappen">
+    <AerialAbility Name="Hoge Ballen"/>
+    <CommandOfArea Name="Uitk. Hoge Ballen"/>
+    <Communication Name="Communicatie"/>
+    <Eccentricity Name="Exentriciteit"/>
+    <Handling Name="Balbehandeling"/>
+    <Kicking Name="Uitrappen"/>
+    <OneOnOnes Name=" Een Op Een"/>
+    <Reflexes Name="Reflexen"/>
+    <RushingOut Name="Uitkomen"/>
+    <TendencyToPunch Name="Neig. Bal Te Boksen"/>
+    <Throwing Name="Uitwerpen"/>
+  </GKAttributes>
+
+  <!--  Player Mental Attributes  -->
+  <MentalAttributes Name="Mentale Eigenschappen">
+    <Aggression Name="Aggressiviteit"/>
+    <Anticipation Name="Anticipatie"/>
+    <Bravery Name="Lef"/>
+    <Composure Name="Zelfbeheersing"/>
+    <Concentration Name="Concentratie"/>
+    <Creativity Name="Creativititeit"/>
+    <Decisions Name="Besissingen"/>
+    <Determination Name="Doorzettingsverm."/>
+    <Flair Name="Flair"/>
+    <Influence Name="Invloed"/>
+    <OffTheBall Name="Zonder Bal"/>
+    <Positioning Name="Positie Spel"/>
+    <TeamWork Name="Teamwerk"/>
+    <WorkRate Name="Inzet"/>
+  </MentalAttributes>
+
+  <!--  Player Physical Attributes  -->
+  <PhysicalAttributes Name="Fysieke Eigenschappen">
+    <Acceleration Name="1ste Meters"/>
+    <Agility Name="Beweegelijkheid"/>
+    <Balance Name="Balans"/>
+    <Jumping Name="Springen"/>
+    <NaturalFitness Name="Nat. Conditie"/>
+    <Pace Name="Snelheid"/>
+    <Stamia Name="Uithoudingsverm."/>
+    <Strength Name="Kracht"/>
+    <InjuryProneness Name="Blessure Gevoelig"/>
+  </PhysicalAttributes>
+
+  <!--  Player Hidden Attributes  -->
+  <HiddenAttributes Name="Verborgen Eigenschappen">
+    <Consistency Name="Constantheid"/>
+    <Dirtiness Name="Vuil Spel"/>
+    <ImpMatches Name="Belangrijke Wed."/>
+    <Versatility Name="Veelzijdigheid"/>
+  </HiddenAttributes>
+
+  <!--  Person Personality Attributes  -->
+  <PersonalityAttributes Name="Persoonlijke Eigenschappen">
+    <Adaptability Name="Aanpassingsverm."/>
+    <Ambition Name="Ambitie"/>
+    <Loyalty Name="Loyaliteit"/>
+    <Pressure Name="Druk"/>
+    <Professional Name="Professioneel"/>
+    <Sportsmanship Name="Sportiviteit"/>
+    <Temperament Name="Temperament"/>
+    <Controversy Name="Controversieel"/>
+  </PersonalityAttributes>
+
+  <!-- Persons Reputation-->
+  <PersonReputation Name="Reputatie" >
+    <Home Name="Binnenland"/>
+    <Current Name="Huidig"/>
+    <World Name="Wereld"/>
+  </PersonReputation>
+
+  <!-- Persons Ability-->
+  <PersonAbility Name="Kwaliteit">
+    <CA Name="CA"/>
+    <PA Name="PA"/>
+    <DIF Name="Verschil"/>
+  </PersonAbility>
+
+  <!-- Player Contracts Screen -->
+  <PlayerContract>
+    <Type Name="Type"/>
+    <Wages Name="Salaris"/>
+    <Started Name="Begonnen"/>
+    <Expires Name="Loopt af"/>
+    <Bonuses Name="Premie's"/>
+    <JoinedClub Name="Bij Club Sinds"/>
+    <LoanFrom Name="Gehuurd van"/>
+    <AgreedPrice Name="Afgesproken Prijs"/>
+    <Value Name="Waarde"/>
+    <AskingPrice Name="Vraagprijs"/>
+    <Clausules Name="Clausules"/>
+    <TeamStatus Name="Team Status"/>
+    <TransfLoanStatus Name="Transfer/Huur Status"/>
+    <Happiness Name="Gelukkig"/>
+    <Unhappy Name="Ongelukkig">
+      <BtnSelectAll Name="Selecteer Allemaal"/>
+      <BtnClear Name="Leeg"/>
+    </Unhappy>    
+    <ContractDetails Name="Contract Details"/>
+    <TransferDetails Name="Transfer Details"/>
+    <ContractsType>
+      <Loan Name="Huur Contract"/>
+      <NonContract Name="Geen Contract"/>
+      <Youth Name="Jeugd Contract"/>
+      <PartTime Name="Part Time Contract"/>
+      <FullTime Name="Full Time Contract"/>
+    </ContractsType>
+    <SaveMessage Name="Speler contract is opgeslagen"/>
+  </PlayerContract>
+
+  <!-- Club Finances Screen -->
+  <ClubFinances Name="Financien">
+    <TransferBudgetSeason Name="Transfer Budget(Seizoen)"/>
+    <TransferBudgetRemain Name="Transfer Budget(Huidig)"/>
+    <PercentageAvaiable Name="% of transferbudget beschikbaar"/>
+    <Sponsors Name="Sponsors"/>
+    <LoansOutStanding Name="Leningen Uitstaan"/>
+    <Balance Name="Balans"/>
+    <WageBudget Name="Salaris Budget"/>
+    <WageUsed Name="Salaris Gebruikt"/>
+    <SugarDaddy Name="Suikeroom"/>
+    <SaveMessage Name="Club Financien is opgeslagen"/>
+  </ClubFinances>
+
+  <!-- Club Players List COlumns Names -->
+  <ClubPlayersList>
+    <Morale Name="Moraal"/>
+    <DisplayedName Name="Naam"/>
+    <FirstName Name="Voornaam"/>
+    <LastName Name="Achternaam"/>
+    <CommonName Name="Bijnaam"/>
+    <NationName Name="Landen"/>
+    <Value Name="Waarde"/>
+    <AskValue Name="Vraag Waarde"/>
+    <PlayerID Name="Speler UID"/>
+    <NationID Name="Land UID"/>
+    <Born Name="Geboortedatum"/>
+    <CA Name="CA"/>
+    <PA Name="PA"/>
+    <IsInjured Name="Is Geblesseerd"/>
+    <IsBaned Name="Is Geschorst"/>
+    <Age Name="Leeftijd"/>
+    <Condition Name="Conditie (%)"/>
+    <GroupBox Name="Optie"/>
+    <CreateHistoryPoints Name="Maak Geschiedenis Punt"/>
+    <HealButton Name="Verzorg Team"/>
+    <InspireButton Name="Inspireer Team"/>
+    <UnbanButton Name="Verwijder schorsingen"/>
+    <DestroyButton Name="Vernietig Team"/>
+    <HealMessage Name="Alle Spelers zijn verzorgd"/>
+    <InspireMessage Name="Alle Spelers zijn gemotiveerd"/>
+    <UnbanMessage Name="Alle schorsingen zijn verwijderd"/>
+    <DestroyMessage Name="Alle Spelers zijn compleet afgetuigd!"/>
+    <HistoryPointsMessage Name="Geschiedenis Punt gecreeerd"/>
+  </ClubPlayersList>
+
+  <!-- Clubs Kits-->
+  <Kits Name="Shirts">
+    <Kit Name="Shirt"/>
+  </Kits>
+  
+  <!-- Club Affiliations-->
+  <Affiliations Name="Satalietclubs">
+  <List>
+        <Teams Name="Teams"/>
+        <Type Name="Type"/>
+    </List>
+    <Options Name="Informatie">
+      <Parent Name="Moederclub"/>
+      <Feeder Name="Satalietclub"/>
+      <StartDate Name="Begin datum"/>
+      <MainBenefit Name="Hoofddoel"/>
+      <AnnualFee Name="Jaarlijkse Bijdrage"/>
+      <Benefits Name="Vriendschappelijke Bijdrage"/>
+    </Options>
+    <MainBenefits>
+      <Local Name="Een lokale samenwerking waarbij spelers uitgeleend worden"/>
+      <National Name="Een nationale samenwerking waarbij spelers worden uitgeleend"/>
+      <InterNational Name="Een internationale samenwerking waarbij spelers worden uitgeleend"/>
+      <FirstOption Name="De moederclub heeft eerste optie tot koop"/>
+      <AvoidWorkPermit Name="Om werkvergunning te omzeilen."/>
+      <FinancialBenefits Name="Financiele voordelen voor beide teams"/>
+      <NA Name="N/A"/>
+    </MainBenefits>
+    <Benefits>
+      <MoveFreely Name="Spelers mogen transfervrij naar moederclub"/>
+      <GoOnLoan Name="Spelers mogen worden verhuurd"/>
+      <FirstOption Name="Moederclub heeft eerste optie tot koop"/>
+      <PlayFriendlies Name="Speelt vriendschappelijke wedstrijden"/>
+      <AnnualPayment Name="Jaarlijkse bijdrage"/>
+      <HelpFeederClub Name="Helpt met het opbouwen van een faciliteit van de satalietclub"/>
+      <MerchandisingSales Name="De aanwezigheid van de moederclub in het land van de satalietclub zorgt voor een grote financiele winst"/>              
+    </Benefits>
+    <EditAffiliation>
+      <ChangeParent Name="Verander satalietclub"/>
+      <ChangeFeeder Name="Verander moederclub"/>
+      <SearchClubMessage Name="Type de naam in van de club die je zoekt"/>
+    </EditAffiliation>
+    <SaveMessage Name="Satalietclubs opgeslagen"/>
+  </Affiliations>
+  
+  <!-- Club Information Screen -->
+  <ClubInformation Name="Overzicht">
+    <Status
+      Prof="Professioneel"
+      SemiPro="Semi-Professioneel"
+      Amateur="Amateur"
+    />
+    <Nation Name="Land"/>
+    <YearFounded Name="Jaar oprichting"/>
+    <Status Name="Status"/>
+    <Reputation Name="Reputatie"/>
+    <FavouredPer Name="Favoriet Personeel"/>
+    <DislikedPer Name="Gehaat Personeel"/>
+    <FierceRivals Name="Grootste Rivalen"/>
+    <OtherRivals Name="Andere Rivalen"/>
+    <Facilities Name="Training Faciliteiten"/>
+    <YouthFacilities Name="Jeugd Faciliteiten"/>
+    <YouthAcademy Name="Jeugd Academie"/>
+    <Morale Name="Moraal"/>
+    <AvgAttend Name="Gemiddeld Aantal Bezoekers"/>
+    <MaxAttend Name="Maximaal Aantal Bezoekers"/>
+    <MinAttend Name="Minimun Aantal Bezoekers"/>
+    <SaveMessage Name="Club Informatie Opgeslagen"/>
+  </ClubInformation>
+
+  <!--  Stadium Information -->
+  <Stadium Name="Stadion">
+    <Name Name="Naam"/>
+    <Capacity Name="Capaciteit"/>
+    <Seating Name="Stoelen"/>
+    <UsedCapacity Name="Capaciteit Gebruikt"/>
+    <ExpCapacity Name="Uitgebreide Capaciteit"/>
+    <PitchDimen Name="Veld Afmeting"/>
+    <Length Name="Lengte:"/>
+    <Width Name="Breede:"/>    
+    <Roof Name="Dak"/>
+    <UndersoilHeating Name="Stoelverwarming"/>
+    <PitchCondition Name="Veld Conditie"/>
+  </Stadium>
+
+  <!-- Attributes used by filter...-->
+  <Attributes>
+    <Player Name="Speler">
+      <IsRegen Name="Regen"/>
+      <InternationalRetirement Name="Gestopt van Int. Voetbal"/>
+      <DeclaredForNation Name="Uitkomend voor land"/>
+      <UID Name="ID"/>
+      <CityOfBirth Name="Geboorteplaats"/>
+      <DisplayedName Name="Naam"/>
+      <FirstName Name="Voornaam"/>
+      <LastName Name="Achternaam"/>
+      <Nickname Name="Bijnaam"/>
+      <IsInjured Name="Geblesseerd"/>
+      <IsBanned Name="Geschorst"/>
+      <CA Name="CA"/>
+      <PA Name="PA"/>
+      <Value Name="Waarde"/>
+      <AskValue Name="Gevraagde Waarde"/>
+      <Born Name="Geboortedatum"/>
+      <Age Name="Leeftijd"/>
+      <Fitness Name="Fitnes"/>
+      <Condition Name="Conditie"/>
+      <Jadeness Name="Vermoeid"/>
+      <IntCaps Name="Int.Caps"/>
+      <IntGoals Name="Int.Goals"/>
+      <U21Caps Name="U21.Caps"/>
+      <U21Goals Name="U21.Goals"/>
+      <Height Name="Hoogte"/>
+      <Weight Name="Gewicht"/>
+      <Morale Name="Moraal"/>
+      <AllNames Name="Alle Namen"/>
+      <WorldReputation Name="Wereld Rep."/>
+      <CurrentReputation Name="Huidige Rep."/>
+      <HomeReputation Name="Binnenland Rep."/>
+      <HasContract Name="Heeft Contract"/>
+      <HasLoanContract Name="Heeft Huur Contract"/>
+      <PreferedMoves Name="Favoriete Acties">
+        <PPM1 Name="Rent Met De Bal Over Links"/>
+	         <PPM2 Name="Rent Met De Bal Over Rechts"/>
+	         <PPM3 Name="Rent Met De Bal Door Het Midden"/>
+	         <PPM4 Name="Komt Op de Tegenstanders Helft"/>
+	         <PPM5 Name="Beweegt In Zones"/>
+	         <PPM6 Name="Gaat Naar Voren Wanneer Mogelijk"/>
+	         <PPM7 Name="Speelt Makkelijke Korte Pasen"/>
+	         <PPM8 Name="Probeert Vaak Dodelijke Ballen Te Spelen"/>
+	         <PPM9 Name="Schiet Van Afstand"/>
+	         <PPM10 Name="Schiet Met Kracht"/>
+	         <PPM11 Name="Plaats Schoten"/>
+	         <PPM12 Name="Schiet Met Effect"/>
+	         <PPM13 Name="Omspeeld Graag De Doelman"/>
+	         <PPM14 Name="Probeert Buitenspel Te Omzeilen"/>
+	         <PPM15 Name="Gebruikt Buitenkantje Voet"/>
+	         <PPM16 Name="Dekt Tegenstander Kort"/>
+	         <PPM17 Name="Provoceert De Tegenstander"/>
+	         <PPM18 Name="Gaat In Discussie Met Scheidsrechters"/>
+	         <PPM19 Name="Speelt Met De Rug Naar Het Doel"/>
+	         <PPM20 Name="Komt De Bal Ophalen"/>
+	         <PPM21 Name="Speelt Een-tweetjes"/>
+	         <PPM22 Name="Probeert Doelman Te Lobben"/>
+	         <PPM23 Name="Bepaalt Tempo"/>
+		 <PPM24 Name="Probeert Met Volly Te Schieten"/>
+	         <PPM25 Name="Kijkt Voor Een Pass Inplaats Van Zelf Scoren"/>
+	         <PPM26 Name="Speelt Niet Door Het Midden"/>
+	         <PPM27 Name="Vertraagt Het Spel"/>
+		 <PPM28 Name="Trapt Bal Voorbij De Tegenstander"/>
+		 <PPM29 Name="Speelt De Bal Naar De Rechter Voet Om Te Dribbelen"/>
+	         <PPM30 Name="Speelt De Bal Naar De Linker Voet Om Te Dribbelen"/>
+	         <PPM31 Name="Speelt Met Druk Op De Bal"/>
+	         <PPM32 Name="Arriveert Laat In Tegenstanders Helft"/>
+	         <PPM33 Name="Probeert Uit De Zorgen Te Blijven"/>
+	         <PPM34 Name="Blijft Altijd Achter"/>
+	         <PPM35 Name="Omzeilt Zwakke Voet"/>
+		 <PPM36 Name="Probeert Truckjes"/>
+	         <PPM37 Name="Probeert Vrije Trappen Van Afstand Te Scoren"/>
+	         <PPM38 Name="Duikt In Tackels"/>
+	         <PPM39 Name="Duikt Niet In Tackels"/>
+	         <PPM40 Name="Snijdt Naar Binnen"/>
+		 <PPM41 Name="Blijft Bij De Zijlijn"/>
+		 <PPM42 Name="Vermaakt Het Publiek"/>
+		 <PPM43 Name="Probeert In Een Keer Te Schieten"/>
+		 <PPM44 Name="Probeert Over Lange Afstanden Te passen"/>
+	         <PPM45 Name="Wil De Bal Graag In De Voeten Aangespeeld Krijgen"/>
+	         <PPM46 Name="Trapt Vrije trappen Met kracht"/>
+	         <PPM47 Name="Probeert Een tegenstander Meerdere Malen Te Vernederen"/>
+	         <PPM48 Name="Wil De Bal Vaak Van flank Te Wisselen"/>
+         <SaveMessage Name="Spelers Voorkeuren Opgeslagen!"/>
+      </PreferedMoves>
+    </Player>
+    <PlayerRating Name="Waardering">
+      <ActualRating Name="Actuele Waardering"/>
+      <PotentialRating Name="Potentiele Waardering"/>
+      <ActualBestPos Name="Beste Positie"/>
+      <PotentialBestPos Name="Pot. Beste Positie"/>
+      <Weight Name="Gewicht"/>
+      <Settings Name="Waardering Eigenschappen"/>
+      <Overview Name="Waardering Systeem"/>
+      <DialogFileType Name="FMRTE - Waardering File"/>
+      <SaveMessage Name="Waardering Eigenschappen Opgeslagen!"/>
+    </PlayerRating>
+    <Contract Name="Contract">
+      <AppearanceBonus Name="Wedstrijd Premie"/>
+      <Club Name="Club"/>
+      <ContractExpiryDate Name="Afloopdatum"/>
+      <ContractStarted Name="Begonnen"/>
+      <GoalBonus Name="Doelpunten Bonus"/>
+      <CleanSheetBonus Name="Clean Sheet Bonus"/>
+      <WagePerWeek Name="Salaris"/>
+      <ContractType Name="Type"/>
+      <TeamStatus Name="Team Status">
+        <Indispensable Name="Onmisbaar"/>
+        <FirstTeam Name="Eerste Elftal"/>
+        <SquadRotation Name="In Rotatie"/>
+        <Backup Name="Reserve"/>
+        <HotProspect Name="Groot Talent"/>
+        <DecentYoung Name="Talent"/>
+        <NotNeeded Name="Niet Nodig"/>
+      </TeamStatus>
+      <Unhappiness Name="">
+        <!--Major Concerns -->
+        <Motive1 Name="Wil naar een grotere club"/>
+        <Motive2 Name="Wil een verbeterd contract"/>
+        <Motive3 Name="Is boos dat je hem niet ziet als eerste elftal speler"/>
+        <Motive4 Name="Boos vanwege boete"/>
+        <Motive5 Name="Ongerust over zijn toekomst bij de club"/>
+        <Motive9 Name="Wil een nieuwe uitdaging"/>
+        <Motive14 Name="Haat je en vind het moeilijk voor je te werken"/>
+        <Motive17 Name="Wil op de transferlijst geplaatst worden"/>
+        <Motive27 Name="Vind dat hij evenveel moet verdienen als de beste spelers van de club"/>
+        <Motive33 Name="Denkt dat de manager hem wilt vervangen"/>
+        <Motive34 Name="Ongerust vanwege de geruchten dat de manager hem gaat vervangen"/>
+        <Motive35 Name="Vind dat er te veel concurrentie voor de basis is"/>
+        <Motive37 Name="Vind dat de selectie breder moet"/>
+        <Motive38 Name="Ongelukkig over de verkoop van een sterspeler"/>
+        <Motive39 Name="Onbekend"/>
+        <Motive63 Name="Ongelukkig dat hem verteld is dat hij niet meer in het eerste mag spelen"/>
+        <!--Slight Concerns -->
+        <Motive6 Name="Heeft moeite met de leefstijl"/>
+        <Motive7 Name="Heeft persoonlijke problemen"/>
+        <Motive8 Name="Ongelukkig dat hij niet weg mag"/>
+        <Motive10 Name="Vind dat je hem discrimineerd"/>"/>
+        <Motive11 Name="Ongelukkig vanwege behandeling teammaat"/>
+        <Motive12 Name="Haat (Speler)"/>
+        <Motive13 Name="Haat de assistent manager"/>
+        <Motive15 Name="Vind dat hij een belangrijkere rol verdiend"/>
+        <Motive16 Name="Vind dat zijn training zijn ontwikkeling in de weg staat"/>
+        <Motive18 Name="Begint heimwee te krijgen"/>
+        <Motive19 Name="Ongelukkig vanwege spelen met injectie"/>
+        <Motive20 Name="Wil de club niet verlaten"/>
+        <Motive21 Name="Heeft rust nodig"/>
+        <Motive22 Name="Onzeker over zijn toekomst bij de club nadat de aanvoerderband is afgenomen"/>
+        <Motive23 Name="Ongelukkig omdat hij is gewisseld"/>
+        <Motive24 Name="Ongerust vanwege de financiele problemen"/>
+        <Motive25 Name="Voelt de hoge druk van zijn grote waarde bij de club"/>
+        <Motive26 Name="Vind dat de scheidsrechters hem benadelen"/>
+        <Motive28 Name="Denkt dat je de club wilt verlaten"/>
+        <Motive29 Name="Ongerust over het gebrek aan ervaring van de manager"/>
+        <Motive30 Name="Teleurgesteld door de sfeer bij de club"/>
+        <Motive31 Name="Vind dat de club ondermaats presteerd"/>
+        <Motive32 Name="Wil de club onder het bosman arrest verlaten"/>
+        <Motive36 Name="Vind dat je niet naar je spelers luisterd"/>
+        <Motive40 Name="Ongerust vanwege de geruchten"/>
+        <Motive41 Name="Kan zijn plek in de nieuwe woonomgeving niet vinden"/>
+        <Motive42 Name="Vind dat je het team niet genoeg krediet geeft"/>
+        <Motive43 Name="Vind dat je te hard voor het team bent"/>
+        <Motive44 Name="Vind dat je de spelers in de war brengt"/>
+        <Motive45 Name="Vind dat je onnodig druk op de spelers legt"/>
+        <Motive46 Name="Vind dat sommige spelers meer krediet krijgen dan andere"/>
+        <Motive47 Name="Is ongelukkig over je omgang met spelers op de wedstrijddag"/>
+        <Motive48 Name="Vind dat je meer leiderschap moet tonen"/>
+        <Motive49 Name="Is ongelukkig met de assistent managers toespraak"/>
+        <Motive50 Name="Heeft het vertrouwen in de manager verloren"/>
+        <Motive51 Name="Ongerust dat de club zijn beste spelers moet verkopen"/>
+        <Motive52 Name="Is ongelukkig dat je hem hebt terug getrokken van een interland"/>
+        <Motive53 Name="Unknown"/>
+        <Motive54 Name="Wil de club niet buiten gewerkt worden"/>
+        <Motive55 Name="Vind dat je hem niet beoordeeld als speler"/>
+        <Motive56 Name="wil zekerheid over zijn rol binnen de club"/>
+        <Motive57 Name="Vind dat zijn beste dagen zijn geweest"/>
+        <Motive58 Name="Voelt de druk van de media"/>
+        <Motive59 Name="Vind dat de media hem te veel kritiek geeft"/>
+        <Motive60 Name="Vind dat je hem niet goed beoordeeld"/>
+        <Motive61 Name="Wil de club niet verlaten vanwege financiele problemen"/>
+        <Motive62 Name="Wil spelen op zijn favoriete positie"/>
+        <Motive64 Name="Wil niet weg bi jde club vanwege een goed bod"/>
+      </Unhappiness>
+      <TransferStatus Name="Transfer/Huur Status">
+        <None Name="Geen"/>
+        <Listed Name="Op Transferlijst"/>
+        <ByRequest Name="Op Verzoek"/>
+        <NotForSell Name="Niet Te Koop"/>
+        <NotForLoan Name="Niet te Huur"/>
+      </TransferStatus>
+      <AgreedPrice Name="Afgesproken Prijs"/>
+      <SquadNumber Name="Nummer"/>
+    </Contract>
+    <LoanContract Name="Huur Contract">
+      <AppearanceBonus Name="Wedstrijd Bonus"/>
+      <Club Name="Club"/>
+      <ContractExpiryDate Name="Afloop Datum"/>
+      <ContractStarted Name="Begonnen"/>
+      <GoalBonus Name="Doelpunten Premie"/>
+      <WagePerWeek Name="Salaris"/>
+      <ContractType Name="Type"/>
+      <AgreedPrice Name="Afgesproken Prijs"/>
+    </LoanContract>
+    <Nation Name="Land">
+      <Overview Name="Overzicht"/>
+      <ID Name="Land ID"/>
+      <Name Name="Land Naam"/>
+      <Reputation Name="Reputatie"/>
+      <Capital Name="Kapitaal"/>
+      <Continent Name="Continent"/>
+      <Importance Name="Belangrijk">
+        <VeryImportant Name="Erg Belangrijk"/>
+        <Important Name="Belangrijk"/>
+        <Unimportant Name="Niet belangrijk"/>
+        <Useless Name="Nutteloos"/>
+      </Importance>
+      <Development Name="Ontwikkeling">
+        <Developed Name="Ontwikkeld"/>
+        <Developing Name="Ontwikkelend"/>
+        <ThirdWorld Name="Derde Wereld"/>
+      </Development>      
+      <Economy Name="Economie"/>
+      <EuroMember Name="EU Lid"/>
+      <YearsToGainNationality Name="Jaren om ntionaliteit te krijgen"/>
+      <FIFAPosition Name="FIFA Positie"/>
+      <FIFAScore Name="FIFA Score"/>
+      <LeagueImportancy Name="Belangrijkheid Competitie"/>
+      <SaveMessage Name="Land Opgeslagen!"/>
+    </Nation>
+    <GoalKeeperAttributes Name="GK Eigenschappen">
+      <AerialAbility Name="Hoge Ballen"/>
+      <CommandOfArea Name="Uitk. Hoge Ballen"/>
+      <Communication Name="Communicatie"/>
+      <Eccentricity Name="Exentriciteit"/>
+      <Handling Name="Balbehandeling"/>
+      <Kicking Name="Uitrappen"/>
+      <OneOnOnes Name="Een Op Een"/>
+      <Reflexes Name="Reflexen"/>
+      <RushingOut Name="Uikomen"/>
+      <TendencyToPunch Name="Neig. Bal te Boksen"/>
+      <Throwing Name="Uitwerpen"/>
+    </GoalKeeperAttributes>
+    <MentalAttributes Name="Mentale Eigenschappen">
+      <Aggression Name="Aggressiviteit"/>
+      <Anticipation Name="Anticipatie"/>
+      <Bravery Name="Lef"/>
+      <Composure Name="Zelfbeheersing"/>
+      <Concentration Name="Concentratie"/>
+      <Creativity Name="Creativiteit"/>
+      <Decisions Name="Beslissingen"/>
+      <Determination Name="Doorzettingsverm."/>
+      <Flair Name="Flair"/>
+      <Influence Name="Invloed"/>
+      <OffTheBall Name="Zonder Bal"/>
+      <Positioning Name="Positie Spel"/>
+      <Teamwork Name="Teamwerk"/>
+      <Workrate Name="Inzet"/>
+    </MentalAttributes>
+    <PhysicalAttributes Name="Fysieke Eigenschappen">
+      <Acceleration Name="1st Meters"/>
+      <Agility Name="Beweeglijkheid"/>
+      <Balance Name="Balans"/>
+      <Jumping Name="Springen"/>
+      <LeftFoot Name="Linker Voet"/>
+      <NaturalFitness Name="Nat. Conditie"/>
+      <Pace Name="Snelheid"/>
+      <RightFoot Name="Rechter Voet"/>
+      <Stamina Name="Uithoudingsverm."/>
+      <Strength Name="Kracht"/>
+    </PhysicalAttributes>
+    <HiddenAttributes Name="Verborgen Eigenschappen">
+      <Consistency Name="Constantheid"/>
+      <Dirtiness Name="Vuil spel"/>
+      <ImportantMatches Name="Belangrijke Weds."/>
+      <InjuryProness Name="Blessure Gevoelig"/>
+      <Versatility Name="Veelzijdigheid"/>
+    </HiddenAttributes>
+    <TechnicalAttributes Name="Technische Eigenschappen">
+      <Corners Name="Hoekschoppen"/>
+      <Crossing Name="Voorzetten"/>
+      <Dribbling Name="Dribbelen"/>
+      <Finishing Name="Afmaken"/>
+      <FirstTouch Name="Balaanname"/>
+      <Freekicks Name="Vrije Trappen"/>
+      <Heading Name="Koppen"/>
+      <LongShots Name="Afstandsschoten"/>
+      <Longthrows Name="Verre Inworpen"/>
+      <Marking Name="Mandekking"/>
+      <Passing Name="Passen"/>
+      <PenaltyTaking Name="Strafschoppen"/>
+      <Tackling Name="Tackelen"/>
+      <Technique Name="Techniek"/>
+    </TechnicalAttributes>
+    <PersonalityAttributes Name="Persoonlijke Eigenschappen Attributes">
+      <Adaptability Name="Aanpassingsverm."/>
+      <Ambition Name="Ambitie"/>
+      <Loyalty Name="Loyalty"/>
+      <Pressure Name="Druk"/>
+      <Professional Name="Professioneel"/>
+      <Sportsmanship Name="Sportiviteit"/>
+      <Temperament Name="Temperament"/>
+      <Controversy Name="Controversieel"/>
+    </PersonalityAttributes>
+     <Positions Name="Posities">
+          <FreeRole Name="Vrije Rol"/>
+          <Attacker Name="Aanvaller" Small="S"/>
+          <AttackingMidfielder Name="Aanvallende Middenvelder" Small="AM"/>
+          <Midfielder Name="Middenvelder" Small="M"/>
+          <DefensiveMidfielder Name="Verdedigende Middenvelder" Small="VM"/>
+          <Defender Name="Verdediger" Small="V"/>
+          <Sweeper Name="Libero" Small="SW"/>
+          <WingBack Name="Vleugelverdediger" Small="WB"/>
+          <Goalkeeper Name="Doelman" Small="DM"/>
+          <Left Name="Links" Small="L"/>
+          <Centre Name="Centraal" Small="C"/>
+          <Right Name="Rechts" Small="R"/>
+          <PositionsDesc Name="Postities"/>
+    </Positions>
+    <NewPositions Name="Nieuwe Positie">
+      <AttackerCentral Name="Aanvaller Centraal"/>
+      <AttackingMidCentral Name="Aanvallende Mid Centraal"/>
+      <AttackingMidLeft Name="Aanvallend Mid. Links"/>
+      <AttackingMidRight Name="Aanvallend Mid. Rechts"/>
+      <DefenderCentral Name="Verdediger Centraal"/>
+      <DefenderLeft Name="Verdediger Links"/>
+      <DefenderRight Name="Verdediger Rechts"/>
+      <DefensiveMidfielderCentral Name="Verdedigende Middenvelder Centraal"/>
+      <MidfielderCentral Name="Middenvelder Centraal"/>
+      <MidfielderLeft Name="Midenvelder Links"/>
+      <MidfielderRight Name="Middenvelder Rechts"/>
+      <WingBackLeft Name="Vleugelverdediger Links"/>
+      <WingBackRight Name="Vleugelverdediger Rechts"/>
+    </NewPositions>
+    <!-- Club zone-->
+    <Club>
+      <Name Name="Naam"/>
+      <ShortName Name="Korte Naam"/>
+      <NumberOfAffiliatedClubs Name="Aantal Satalietclubs"/>
+      <MaxAffiliatedClubNumber Name="Max. Satalietclubs"/>
+    </Club>
+    <!-- Staff zone-->
+    <Staff>
+      <IsRegen Name="Regen"/>
+      <Information Name="Informatie"/>
+      <DisplayedName Name="Naam"/>
+      <FirstName Name="Voornaam"/>
+      <LastName Name="Achternaam"/>
+      <NickName Name="Bijnaam"/>      
+      <Age Name="Leeftijd"/>
+      <Born Name="Geboortedatum"/>
+      <CityOfBirth Name="Stad"/>
+      <CA Name="Huidge Vermogen"/>
+      <PA Name="Potentiele Vermogen"/>
+      <IntCaps Name="Int.Caps"/>
+      <IntGoals Name="Int.Goals"/>
+      <U21Caps Name="U21.Caps"/>
+      <U21Goals Name="U21.Goals"/>
+      <ID Name="ID"/>
+      <WorldReputation Name="Wereld Rep."/>
+      <CurrentReputation Name="Huidige Rep."/>
+      <HomeReputation Name="Binnenlandse Rep."/>
+      <HasContract Name="Heeft Contract"/>
+      <ContractJob Name="Baan"/>
+      <Team Name="Team"/>
+      <NationalTeamJob Name="Nationale Baan"/>
+      <NationalTeam Name="Nationale Team"/>
+    </Staff>
+    <StaffRating Name="Training Waardering">
+      <Strength Name="Kracht"/>
+      <Aerobic Name="Aerobic"/>
+      <Goalkeeping Name="Keeper"/>
+      <Tactics Name="Tacktiek"/>
+      <BallControl Name="Balcontrole"/>
+      <Defending Name="Verdedigen"/>
+      <Attacking Name="Aanvallen"/>
+      <Shooting Name="Schieten"/>
+      <SetPieces Name="Lijnen Uitzetten"/>
+    </StaffRating>
+    <ChairmanAttributes Name="Voorzitter Eigenschappen">
+      <Business Name="Zaken"/>
+      <Interference Name="Interferentie"/>
+      <Patience Name="Geduld"/>
+      <Resources Name="Hulpmiddelen"/>
+    </ChairmanAttributes>
+    <CoachingAttributes Name="Trainer Eigenschappen">
+      <Attacking Name="Aanvallen"/>
+      <Defending Name="Verdedigen"/>
+      <Fitness Name="Fitnes"/>
+      <Goalkeepers Name="Keepers"/>
+      <Mental Name="Mentaal"/>
+      <Player Name="Speler"/>
+      <Tactical Name="Tacktisch"/>
+      <Technical Name="Technisch"/>
+      <ManManagement Name="People Management"/>
+      <WorkingWithYoungsters Name="Werken met Jeugd"/>      
+    </CoachingAttributes>
+    <StaffMentalAttributes Name ="Mentale Eigenschappen">
+      <Adaptability Name="Aanpassingsverm."/>
+      <JudgingPlayerAbility Name="CA Inschatten"/>
+      <JudgingPlayerPotential Name="Pa Inschatten"/>
+      <LevelOfDiscipline Name="Discipline"/>
+      <Motivating Name="Motivatie"/>
+      <Physiotherapy Name="Fysiotherapie"/>
+      <TacticalKnowledge Name="Tactische Kennis"/>
+    </StaffMentalAttributes>
+    <StaffPersonality Name="Persoonlijkheid">
+                <Adaptability Name="Aanpassingsvermogen"/>
+                <Ambition Name="Ambitie"/>
+                <Controversy Name="Controversieel"/>
+                <Determination Name="Doorzettingsverm."/>
+                <Loyalty Name="Loyaliteit"/>
+                <Pressure Name="Druk"/>
+                <Professionalism Name="Profession."/>
+                <Sportsmanship Name="Sportiviteit"/>
+                <Temperament Name="Temperament"/>
+          </StaffPersonality>   
+    <NonTacticalAttributes Name="Niet Tactische Eigenschappen">
+                <BuyingPlayers Name="Spelers Kopen"/>
+                <HardnessOfTraining Name="Hardheid Trainingen"/>
+                <MindGames Name="Gedachtespelletjes"/>
+                <SquadRotation Name="Selectie Rotatie"/>
+          </NonTacticalAttributes>
+    <RolesAttributes Name="Stafposities">
+                <AssistantManager Name="Assistant Manager"/>
+                <Coach Name="Trainer"/>
+                <FitnessCoach Name="Fitnes Coach"/>
+                <GoalkeepingCoach Name="Keeperstrainer"/>
+                <Manager Name="Manager"/>
+                <Physio Name="Physio"/>
+                <Scout Name="Scout"/>
+          </RolesAttributes>
+    <TacticalAttributes Name="Tactische Eigenschappen">
+              <Attacking Name="Aanvallen"/>
+              <Depth Name="Diepte"/>
+              <Directness Name="Directheid"/>
+              <Flamboyancy Name="Flamboytie"/>
+              <Flexibility Name="Flexibiliteit"/>
+              <FreeRoles Name="Vrije Rollen"/>
+              <Marking Name="Mandekking"/>
+              <OffSide Name="Buitenspel"/>
+              <Pressing Name="Drukken"/>
+              <SittingBack Name="Terughoudend"/>
+              <Tempo Name="Tempo"/>
+              <UseOfPlaymaker Name="Spelmaker gebruiken"/>
+              <UseOfSubstitutions Name="Wisselspelers gebruiken"/>
+              <Width Name="Breedte"/>      
+         </TacticalAttributes>
+    <GamerMentalAttributes Name="Mentale Eigenschappen">
+    	      <HandsOnApproach Name="Benaderen"/>
+    	      <DomesticPlayerBias Name="Binnenlandse Speler Aantrekkelijkehid"/>
+    	      <TacticalConsistency Name="Tactische Constantheid"/>
+    	      <ClubPlayerLoyalty Name="Club/Speler Loyaliteit"/>
+    	      <SquadDiscipline Name="Elftal Discipline"/>
+    	      <FinancialControl Name="Financiele Controle"/>
+        </GamerMentalAttributes>
+
+      
+    <League Name="Competitie">
+                <Name Name="Competitie Naam"/>
+                <Information Name="Informatie"/>
+                <ID Name="ID"/>
+                <Reputation Name="Reputatie"/>
+                <Standings Name="Standen"/>
+                <TeamName Name="Team"/>
+                <GamesPlayed Name="Gespeelde Wedstrijden"/>
+                <Wins Name="W"/>
+                <Lost Name="L"/>
+                <Draws Name="D"/>
+                <GoalsScored Name="GS"/>
+                <GoalsAllowed Name="GA"/>
+                <TotalPts Name="PTS"/>
+                <Position Name="Pos"/>
+                <SaveMessage Name="Competitie Informatie Opgeslagen!"/>
+          </League>
+
+
+    <Relations Name="Relaties">
+      <Type Name="Type"/>
+      <Player Name="Speler"/>
+      <Staff Name="Trainer"/>
+      <Team Name="Team"/>
+      <Nation Name="Land"/>
+      <Value Name="Waarde"/>
+      <LikesTeam Name="Favoriet Team"/>
+      <DislikesTeam Name="Gehaat Team"/>
+      <LikesPerson Name="Favoriet Persoon"/>
+      <DislikesPerson Name="Gehaat Persoon"/>
+      <LikesCountry Name="Opgeleid in Land"/>
+      <FormedAtClub Name="Opgeleid bij Club"/>
+      <OtherNationality Name="Andere Nationaliteit"/>
+      <Rival Name="Rivaal"/>
+      <SaveMessage Name="Relaties Opgeslagen!"/>
+    </Relations>
+
+    <City Name="City">
+                 <Information Name="Informatie"/>
+                 <Name Name="Stad Naam"/>
+                 <ID Name="ID"/>
+                 <Nation Name="Land"/>
+                 <Latitude Name="Breedtegraad"/>
+                 <Longitude Name="Lengtegraad"/>
+                 <Atraction Name="Aantrekkelijk"/>
+                 <Altitude Name="Hoogte"/>
+                 <InhabintantsRange Name="Inwoners Aantal">
+                 <R0 Name="Niet ingevoerd"/>
+                 <R1 Name="0 - 1000"/>
+                 <R2 Name="1001 - 2500"/>
+                 <R3 Name="2501 - 5000"/>
+                 <R4 Name="5001 - 10000"/>
+                 <R5 Name="10001 - 25000"/>
+                 <R6 Name="25001 - 50000"/>
+                 <R7 Name="50001 - 100000"/>
+                 <R8 Name="100001 - 250000"/>
+                 <R9 Name="250001 - 500000"/>
+                 <R10 Name="500001 - 1000000"/>
+                 <R11 Name="1000001 - 2500000"/>
+                 <R12 Name="2500001 - 5000000"/>
+                 <R13 Name="5000001 - 10000000"/>
+                 <R14 Name="10000001 - 20000000"/>
+                 <R15 Name="20000001+"/>
+                 </InhabintantsRange>
+                 <SaveMessage Name="Stad Opgeslagen!"/>
+                 <ChangeCity Name="Verander Stad"/>
+          <SearchCityMessage Name="Type de naam van de stad in die je wilt zoeken"/>
+            </City>
+
+    
+    <Clausules Name="Clausules">
+              <Type Name="Type"/>
+              <Value Name="Waarde"/>
+              <MinimumFeeRelease Name="Ontsnappingsclausule"/>
+              <NonPromotionRelease Name="Ontsnappingsclausule Bij Geen Promotie"/>
+              <RelegationRelease Name="Ontsnappingsclausule Bij Degradatie"/>
+              <PromotionWageRisePercentage Name="Loonsverhoging Bij Promotie"/>
+              <RelegationWageDropPercentage Name="Loonsverlaging bij Degradatie"/>
+              <ManagerJobReleaseClausule Name="Manager/Coach Ontsnappingsclausule"/>
+              <YearlyWageRisePercentage Name="Jaarlijkse Loonverhoging"/>
+              <SaveMessage Name="Clausule Opgeslagen!"/>
+        </Clausules>
+
+
+    <Sponsors Name="Sponsors">
+                <Type Name="Type"/>
+                <Value Name="Waarde"/>
+                <EndDate Name="Afloop Datum"/>
+                <KitSponsorship Name="Shirt Sponsor"/>
+                <StadiumSponsorship Name="Stadion Sponsors"/>
+                <GeneralSponsorship Name="Algemene Sponsors"/>
+        </Sponsors>
+
+
+    <Debt Name="Uitstaande Leningen">
+              <Amount Name="Aantal"/>
+              <From Name="Van"/>
+              <EndDate Name="Afloop Datum"/>     
+              <Bank Name="Bank"/>
+              <Chairman Name="Voorzitter"/>
+              <CompanyVoluntaryAgreement Name="Inbreng Bedrijf"/>
+              <PlayersUnion Name="Spelers Unie"/>
+              <StateLoan Name="Staatslening"/>
+              <SupportersTrustLoan Name="Supporters Inbreng"/>
+              <GiftLoan Name="Gift Lening"/>
+        </Debt>
+
+
+    <Knowledge Name="Kennis">
+      <Value Name="Waarde"/>
+      <SaveMessage Name="Kennis Informatie Is Opgeslagen!"/>
+    </Knowledge>
+
+    <FutureTransfer Name="Toekomstige Transfers">
+         	<ToolbarIcon Name="Toekomstige Transfers"/>
+              <GroupBoxHeader Name="Toekomstige Transfers - Details"/>
+              <SellerClub Name="Van"/>
+              <BuyerClub Name="Naar"/>
+              <Player Name="Speler"/>
+              <Value Name="Transferbedrag"/>
+              <TransferDate Name="Transferdatum"/>
+              <ChangeBuyerClubTitle Name="Toekomstige club"/>
+              <SearchClubMessage Name="Type de naam van de club in die je wilt zoeken"/>
+              <SaveMessage Name="Toekomstige Transfer Opgeslagen!"/>      
+        </FutureTransfer>    
+
+    
+    <RetireDates Name="Pensioen Datum">
+             <ToolbarIcon Name="Pensioen"/>
+             <GroupBoxHeader Name="Pensioen Datum - Details"/>
+             <Player Name="Speler"/>
+             <Date Name="Pensioen Datum"/>
+             <SaveMessage Name="Spelers Pensioen Datum Opgeslagen."/>
+           </RetireDates>
+           
+    <Languages Name="Talen">
+	            <Language Name="Taal"/>
+	            <Value Name="Waarde"/>
+         </Languages>
+  </Attributes>
+  
+  <SearchMessages>
+    <Nation>
+      <Message Name="Voer de naam van het land in die je wilt zoeken"/>
+      <Title Name="Zoeken voor land"/>
+    </Nation>
+    <Club>
+      <Message Name="Voer de naam van de club in die je wilt zoeken"/>
+      <Title Name="Zoeken voor club"/>
+    </Club>
+    <Person>
+      <Message Name="Voer de naam van de persoon in die je wilt zoeken"/>
+      <Title Name="Zoeken voor persoon"/>
+    </Person>
+  </SearchMessages>
+  
+  
+  <!-- Filter Settings-->
+  <Filter Name="Filter">
+    <WindowName Name="Verfijn je zoekresultaat...."/>
+    <FilterEnable Name="Staan Aan"/>
+    <FilterTypes Name="Zoek voor:">
+      <Player Name="Spelers"/>
+      <PlayerStaff Name="Speler Staf"/>
+      <Coach Name="Technische Staf"/>
+      <Club Name="Clubs"/>
+    </FilterTypes>
+    <AddFilter Name="Voeg nieuw filter toe"/>
+    <ButtonSearch Name="Zoek"/>
+    <ButtonCancel Name="Cancel"/>
+    <Messages>
+      <Founded Name="De zoekresultaten vonden, "/>
+      <NotFound Name="Er is niets gevonden wat aan je criteris voldoet"/>
+      <PlayersErrorMessage Name=" Spelers, wil je ze allemaal toevoegen aan je lijst? Dit kan een tijdje duren.."/>
+      <Warning Name="Waarschuwing"/>
+      <Information Name="Informatie"/>
+    </Messages>
+    <Settings Name="Filter Instellingen">
+      <PlayersColumns Name="Spelers Kolommen"/>
+      <StaffColumns Name="Trainers Kolommen"/>
+      <ClubsColumns Name="Clubs Kolommen"/>
+      <DisplayedColumns Name="Toon Kolommen en zet op volgorde"/>
+      <AvaiableItems Name="Beschikbare Items"/>      
+    </Settings>
+  </Filter>
+
+  <!--  Other Strings -->
+  <Common>
+    <Years Name="Jaren"/>
+    <SearchList Name="Zoek lijst"/>
+    <GameLoaded Name="Spel is Geladen"/>
+    <Yes Name="J"/>
+    <No Name="Nee"/>
+    <True Name="Waar"/>
+    <False Name="Niet Waar"/>
+    <GreaterThanOrEqual Name="Groter Dan"/>
+    <LessThanOrEqual Name="Minder Dan"/>
+    <Between Name="Tussen"/>
+    <Equal Name="Gelijk"/>
+    <NotEqual Name="Niet Gelijk"/>
+    <Search Name="Zoek..."/>
+    <Export Name="Export"/>
+    <Import Name="Import"/>    
+    <Options Name="Opties"/>
+    <PlayerDialogFileType Name="FMRTE Speler File"/>
+    <YouNeedToLoadYourSaveGame Name="Laad eerst je SaveGame in FM"/>
+    <FMNotDetected Name="FMRTE kan je geladen SaveGame niet vinden"/>
+    <GameNotLoaded Name="Druk eerst op de laadknop!"/>
+    <Information Name="Informatie"/>
+    <ERROR Name="Error"/>
+    <Unknown Name="Onbekend"/>
+    <CopyUID Name="Kopieer Unieke ID"/>
+    <UploadProfile Name="Upload Profiel"/>
+    <WonderKid Name="Maak Wonder Kind"/>
+        <AttributesReplaced Name="Deze actie veranderd the attributen van de speler, zodra dit is gedaan kan FMRTE de oude attributen niet terugzetten.
+    Dus als je een back up van deze speler wilt maken, klik op Exporteer.
+    
+    Wil je verder gaan?"/>
+    <DontShowAgain Name="Laat dit bericht niet meer zien"/>
+  </Common>
+
+  <HistoryPoints Name="Geschiedenis Punten">
+    <CreateHistoryPoint Name="Geschiedenis Punt"/>
+    <NewHistoryPoint Name="Nieuw Geschiedenis Punt"/>
+    <Graph Name="Grafiek"/>
+    <Attributes Name="Eigenschappen"/>
+    <AlreadyExists Name="Er is al een geschiedenis punt voor deze datum. Wil je hem vervangen?"/>
+    <Warning Name="Waarschuwing"/>
+    <SaveMessage Name="Nieuw geschiedenis punt gecreerd"/>
+  </HistoryPoints>
+  <!-- Editor Settings-->
+  <Settings>
+    <General Name="Editor Definities">
+      <Language Name="Taal"/>
+      <Author Name="Autheur"/>
+      <Version Name="Versie"/>
+      <Contact Name="Contact"/>
+      <Desciption Name="Beschrijving"/>
+      <Currency Name="Munteenheid"/>
+      <Restore Name="Herstel standaard instellingen"/>
+      <RestoreButton Name="Herstel"/>
+      <SaveMessage Name="Clubs Instellingen Opgeslagen"/>
+    </General>
+    <ClubSettings>
+      <PlayersList Name="Spelers lijsten">
+        <DisplayItems Name="Toon Items En Volgorde"/>
+      </PlayersList>
+      <SaveMessage Name="Clubs Instellingen Opgeslagen"/>
+    </ClubSettings>
+  </Settings>
+  
+    <Swap Name="Wissel Spelers">
+        <Swap Name="Wissel"/>    
+        <From Name="Van"/>
+        <With Name="Met"/>
+        <ChooseAPlayer Name="Kies een speler om, om te wisselen"/>
+        <SaveMessage Name="Beide Spelers zijn succesvol omgewisseld"/>
+        <ErrorMessage Name="Er is een fout opgetreden bij het wisselen van spelers. Herlaad je game"/>
+        <ContractNeeded Name="De wissel is afgebroken omdat beide spelers een contract met een club moeten hebben."/>
+        <SearchPlayer Name="Selecteer de speler die gewisseld moet worden"/>
+        <TypeNameOfPlayer Name="Type de naam in van de spelers die gewisseld moet worden"/>
+        <GamerJobSwapped Name="Nu MOET je het spel opslaan(met een andere naam om problemen te kunnen herstellen),en laad het spel opnieuw om de veranderingen effect te laten hebben"/>
+        <SwapStaff Name="Wissel Technische staf"/>
+        <SwapStaffSearch Name="Zoek voor de persoon die je wilt wisselen"/>
+        <GamersCanOnlyBeManagers Name="PC Speler kan alleen manager zijn"/>
+        <OnlyBeNationalManagers Name="Je kan jezelf alleen manager van een nationaal team maken"/>
+        <StaffWithSameJob Name="Je kan alleen technische staf medewerkers vervangen door mensen met dezelde baan"/>
+    </Swap>
+
+  
+    <Shortlists Name="Shortlists">
+         <NewShortlist Name="Nieuwe Shortlist"/>
+         <LoadShortlist Name="Laad Shortlist"/>
+         <SaveAsShortlist Name="Shortlist Opslaan als"/>
+         <ClearList Name="Lijst legen"/>
+         <FilesDialogFileType Name="Shortlists Files"/>
+         <TotalPlayers Name="Gevonden"/>
+         <AddToNew Name="Voeg aan nieuwe shortlist toe"/>
+         <AddToExisting Name="Voeg aan Shortlist File"/>
+         <RecentlyUsed Name="Recent gebruikte shortlists"/>
+         <AddTo Name="Voeg toe"/>
+     </Shortlists> 
+
+
+     <JobType Name="Baan Soort">
+        <Free Name="Geen Baan"/>
+        <Coach Name="Trainer"/>
+        <Chairman Name="Voorzitter"/>
+        <ManagingDirector Name="Algemeen Directeur"/>
+        <DirectorOfFootball Name="Directeur Betaald Voetbal"/>
+        <Director Name="Directeur"/>
+        <Physio Name="Fysio"/>
+        <Scout Name="Scout"/>
+        <Manager Name="Manager"/>
+        <AstManager Name="Ast. Manager"/>
+        <FitnessCoach Name="Fitnes Trainer"/>
+        <GKCoach Name="Keepers Trainer"/>
+        <YouthCoach Name="Jeugd Trainer"/>
+        <FirstTeamCoach Name="Eerste Elftal Trainer"/>
+        <GeneralManager Name="Manager Algemene Zaken"/>
+    </JobType>
+
+  
+    <Menus>
+        <CopyToClipBoard Name="Kopieer Naam Naar Prikbord"/>
+        <SwapNationalTeamJob Name="Wissel Nationaal Team Baan"/>
+        <SwapClubJob Name="Wissel Club Baan"/>
+    </Menus>
+
+
+    <StaffLists>
+        <Options Name="Contract Opties"/>
+        <Renew Name="Verleng voor 4 jaar"/>
+        <Expire Name="Laat contract aflopen"/>
+        <OneMoreYear Name="+1 jaar"/>
+        <OneLessYear Name="-1 jaar"/>
+        <RenewMessage Name="Alle contracten zijn met 4 jaar verlengd!"/>
+        <ExpireMessage Name="Alle contracten zijn afgelopen!"/>
+        <OneMoreYearMessage Name="Alle contracten zijn met een jaar verlengd"/>
+        <OneLessYearMessage Name="Alle contracten zijn met een jaar verkort"/>
+    </StaffLists>
+
+
+    <CloneCenter Name="Kloon Center">
+        <PlayersToReplace Name="Spelers om te wisselen"/>
+        <AttributesNotToClone Name="Eigenschappen niet klonen"/>
+        <SearchPlayerTitle Name="Kloon Center - Voeg speler toe om te verwisselen"/>
+        <SearchPlayer Name="Voer de naam van de speler in die je wilt vervangen"/>
+        <CloneFinished Name="Alle spelers zijn succesvol gekloond"/>
+    </CloneCenter>
+
+
+   <MiniFMRTE Name="mini FMRTE">
+    <Player>
+    <IsRegen Name="Regen"/>
+            <InternationalRetirement Name="Gestopt van Int. Voetbal"/>
+           <DeclaredForNation Name="Uitkomend voor land"/>
+           <UID Name="ID"/>
+           <CityOfBirth Name="Geboorteplaats"/>
+           <DisplayedName Name="Naam"/>
+           <FirstName Name="Voornaam"/>
+           <LastName Name="Achternaam"/>
+           <Nickname Name="Bijnaam"/>
+           <IsInjured Name="Geblesseerd"/>
+           <IsBanned Name="Geschorst"/>
+           <CA Name="CA"/>
+           <PA Name="PA"/>
+           <Value Name="Waarde"/>
+           <AskValue Name="Gevraagde Waarde"/>
+      <Born Name="Geboortedatum"/>
+            <Age Name="Leeftijd"/>
+            <Fitness Name="Fitnes"/>
+            <Condition Name="Conditie"/>
+            <Jadeness Name="Vermoeid"/>
+            <IntCaps Name="Int.Caps"/>
+            <IntGoals Name="Int.Goals"/>
+            <U21Caps Name="U21.Caps"/>
+            <U21Goals Name="U21.Goals"/>
+           <Height Name="Hoogte"/>
+           <Weight Name="Gewicht"/>
+           <Morale Name="Moraal"/>
+           <AllNames Name="Alle Namen"/>
+            <WorldReputation Name="Wereld Rep."/>
+            <CurrentReputation Name="Huidige Rep."/>
+            <HomeReputation Name="Binnenland Rep."/>
+            <HasContract Name="Heeft Contract"/>
+            <HasLoanContract Name="Heeft Huur Contract"/>
+            <PreferedMoves Name="Favoriete Acties"/>
+    </Player>
+    <PlayerRating Name="Rating">
+            <ActualRating Name="Actuele Waardering"/>
+            <PotentialRating Name="Potentiele Waardering"/>
+            <ActualBestPos Name="Beste Positie"/>
+            <PotentialBestPos Name="Pot. Beste Positie"/>
+            <Weight Name="Gewicht"/>
+
+      <Settings Name="Waardering Eigenschappen"/>
+            <Overview Name="Waardering Systeem"/>
+            <DialogFileType Name="FMRTE - Waardering File"/>
+            <SaveMessage Name="Waardering Eigenschappen Opgeslagen!"/>
+
+    </PlayerRating>
+    <Contract Name="Contract">
+          <AppearanceBonus Name="Wedstrijd Premie"/>
+          <Club Name="Club"/>
+          <ContractExpiryDate Name="Afloopdatum"/>
+          <ContractStarted Name="Begonnen"/>
+          <GoalBonus Name="Doelpunten Bonus"/>
+          <CleanSheetBonus Name="Clean Sheet Bonus"/>
+          <WagePerWeek Name="Salaris"/>
+          <ContractType Name="Type"/>
+          <TeamStatus Name="Team Status">
+            <Indispensable Name="Onmisbaar"/>
+            <FirstTeam Name="Eerste Elftal"/>
+            <SquadRotation Name="In Rotatie"/>
+            <Backup Name="Reserve"/>
+            <HotProspect Name="Groot Talent"/>
+            <DecentYoung Name="Talent"/>
+            <NotNeeded Name="Niet Nodig"/>
+
+      </TeamStatus>
+      <Unhappiness Name=""/>
+     <TransferStatus Name="Transfer/Huur Status">
+             <None Name="Geen"/>
+             <Listed Name="Op Transferlijst"/>
+             <ByRequest Name="Op Verzoek"/>
+             <NotForSell Name="Niet Te Koop"/>
+             <NotForLoan Name="Niet te Huur"/>
+
+            </TransferStatus>
+            <AgreedPrice Name="Afgesproken Prijs"/>
+            <SquadNumber Name="Nummer"/>
+          </Contract>
+          <LoanContract Name="Huur Contract">
+            <AppearanceBonus Name="Wedstrijd Bonus"/>
+            <Club Name="Club"/>
+            <ContractExpiryDate Name="Afloop Datum"/>
+            <ContractStarted Name="Begonnen"/>
+            <GoalBonus Name="Doelpunten Premie"/>
+            <WagePerWeek Name="Salaris"/>
+            <ContractType Name="Type"/>
+            <AgreedPrice Name="Afgesproken Prijs"/>
+          </LoanContract>
+          <Nation Name="Land">
+            <Overview Name="Overzicht"/>
+            <ID Name="Land ID"/>
+            <Name Name="Land Naam"/>
+            <Reputation Name="Reputatie"/>
+            <Capital Name="Kapitaal"/>
+            <Continent Name="Continent"/>
+            <Importance Name="Belangrijk">
+              <VeryImportant Name="Erg Belangrijk"/>
+              <Important Name="Belangrijk"/>
+              <Unimportant Name="Niet belangrijk"/>
+              <Useless Name="Nutteloos"/>
+            </Importance>
+            <Development Name="Ontwikkeling">
+              <Developed Name="Ontwikkeld"/>
+              <Developing Name="Ontwikkelend"/>
+              <ThirdWorld Name="Derde Wereld"/>
+            </Development>      
+            <Economy Name="Economie"/>
+            <EuroMember Name="EU Lid"/>
+
+            <YearsToGainNationality Name="Jaren om ntionaliteit te krijgen"/>
+            <FIFAPosition Name="FIFA Positie"/>
+            <FIFAScore Name="FIFA Score"/>
+            <LeagueImportancy Name="Belangrijkheid Competitie"/>
+            <SaveMessage Name="Land Opgeslagen!"/>
+
+    </Nation>
+        <GoalKeeperAttributes Name="GK Eigenschappen">
+          <AerialAbility Name="Hoge Ballen"/>
+          <CommandOfArea Name="Uitk. Hoge Ballen"/>
+          <Communication Name="Communicatie"/>
+          <Eccentricity Name="Exentriciteit"/>
+          <Handling Name="Balbehandeling"/>
+          <Kicking Name="Uitrappen"/>
+          <OneOnOnes Name="Een Op Een"/>
+          <Reflexes Name="Reflexen"/>
+          <RushingOut Name="Uikomen"/>
+          <TendencyToPunch Name="Neig. Bal te Boksen"/>
+          <Throwing Name="Uitwerpen"/>
+        </GoalKeeperAttributes>
+        <MentalAttributes Name="Mentale Eigenschappen">
+          <Aggression Name="Aggressiviteit"/>
+          <Anticipation Name="Anticipatie"/>
+          <Bravery Name="Lef"/>
+          <Composure Name="Zelfbeheersing"/>
+          <Concentration Name="Concentratie"/>
+          <Creativity Name="Creativiteit"/>
+          <Decisions Name="Beslissingen"/>
+          <Determination Name="Doorzettingsverm."/>
+          <Flair Name="Flair"/>
+          <Influence Name="Invloed"/>
+          <OffTheBall Name="Zonder Bal"/>
+          <Positioning Name="Positie Spel"/>
+          <Teamwork Name="Teamwerk"/>
+          <Workrate Name="Inzet"/>
+        </MentalAttributes>
+        <PhysicalAttributes Name="Fysieke Eigenschappen">
+          <Acceleration Name="1st Meters"/>
+          <Agility Name="Beweeglijkheid"/>
+          <Balance Name="Balans"/>
+          <Jumping Name="Springen"/>
+          <LeftFoot Name="Linker Voet"/>
+          <NaturalFitness Name="Nat. Conditie"/>
+          <Pace Name="Snelheid"/>
+          <RightFoot Name="Rechter Voet"/>
+          <Stamina Name="Uithoudingsverm."/>
+          <Strength Name="Kracht"/>
+        </PhysicalAttributes>
+        <HiddenAttributes Name="Verborgen Eigenschappen">
+          <Consistency Name="Constantheid"/>
+          <Dirtiness Name="Vuil spel"/>
+          <ImportantMatches Name="Belangrijke Weds."/>
+          <InjuryProness Name="Blessure Gevoelig"/>
+
+           <Versatility Name="Veelzijdigheid"/>
+    </HiddenAttributes>
+        <TechnicalAttributes Name="Technische Eigenschappen">
+          <Corners Name="Hoekschoppen"/>
+          <Crossing Name="Voorzetten"/>
+          <Dribbling Name="Dribbelen"/>
+          <Finishing Name="Afmaken"/>
+          <FirstTouch Name="Balaanname"/>
+          <Freekicks Name="Vrije Trappen"/>
+          <Heading Name="Koppen"/>
+          <LongShots Name="Afstandsschoten"/>
+          <Longthrows Name="Verre Inworpen"/>
+          <Marking Name="Mandekking"/>
+          <Passing Name="Passen"/>
+          <PenaltyTaking Name="Strafschoppen"/>
+          <Tackling Name="Tackelen"/>
+          <Technique Name="Techniek"/>
+        </TechnicalAttributes>
+        <PersonalityAttributes Name="Persoonlijke Eigenschappen Attributes">
+          <Adaptability Name="Aanpassingsverm."/>
+          <Ambition Name="Ambitie"/>
+          <Loyalty Name="Loyalty"/>
+          <Pressure Name="Druk"/>
+          <Professional Name="Professioneel"/>
+          <Sportsmanship Name="Sportiviteit"/>
+          <Temperament Name="Temperament"/>
+          <Controversy Name="Controversieel"/>
+        </PersonalityAttributes>
+         <Positions Name="Posities">
+              <FreeRole Name="Vrije Rol"/>
+              <Attacker Name="Aanvaller" Small="S"/>
+              <AttackingMidfielder Name="Aanvallende Middenvelder" Small="AM"/>
+              <Midfielder Name="Middenvelder" Small="M"/>
+              <DefensiveMidfielder Name="Verdedigende Middenvelder" Small="VM"/>
+              <Defender Name="Verdediger" Small="V"/>
+              <Sweeper Name="Libero" Small="SW"/>
+              <WingBack Name="Vleugelverdediger" Small="WB"/>
+              <Goalkeeper Name="Doelman" Small="DM"/>
+              <Left Name="Links" Small="L"/>
+              <Centre Name="Centraal" Small="C"/>
+              <Right Name="Rechts" Small="R"/>
+              <PositionsDesc Name="Postities"/>
+        </Positions>
+        <NewPositions Name="Nieuwe Positie">
+          <AttackerCentral Name="Aanvaller Centraal"/>
+          <AttackingMidCentral Name="Aanvallende Mid Centraal"/>
+          <AttackingMidLeft Name="Aanvallend Mid. Links"/>
+          <AttackingMidRight Name="Aanvallend Mid. Rechts"/>
+          <DefenderCentral Name="Verdediger Centraal"/>
+          <DefenderLeft Name="Verdediger Links"/>
+          <DefenderRight Name="Verdediger Rechts"/>
+          <DefensiveMidfielderCentral Name="Verdedigende Middenvelder Centraal"/>
+          <MidfielderCentral Name="Middenvelder Centraal"/>
+          <MidfielderLeft Name="Midenvelder Links"/>
+          <MidfielderRight Name="Middenvelder Rechts"/>
+          <WingBackLeft Name="Vleugelverdediger Links"/>
+          <WingBackRight Name="Vleugelverdediger Rechts"/>
+        </NewPositions>
+        <!-- Club zone-->
+        <Club>
+          <Name Name="Naam"/>
+          <ShortName Name="Korte Naam"/>
+          <NumberOfAffiliatedClubs Name="Aantal Satalietclubs"/>
+          <MaxAffiliatedClubNumber Name="Max. Satalietclubs"/>
+        </Club>
+        <!-- Staff zone-->
+        <Staff>
+          <IsRegen Name="Regen"/>
+          <Information Name="Informatie"/>
+          <DisplayedName Name="Naam"/>
+          <FirstName Name="Voornaam"/>
+          <LastName Name="Achternaam"/>
+          <NickName Name="Bijnaam"/>      
+          <Age Name="Leeftijd"/>
+          <Born Name="Geboortedatum"/>
+          <CityOfBirth Name="Stad"/>
+          <CA Name="Huidge Vermogen"/>
+          <PA Name="Potentiele Vermogen"/>
+          <IntCaps Name="Int.Caps"/>
+          <IntGoals Name="Int.Goals"/>
+          <U21Caps Name="U21.Caps"/>
+          <U21Goals Name="U21.Goals"/>
+          <ID Name="ID"/>
+          <WorldReputation Name="Wereld Rep."/>
+          <CurrentReputation Name="Huidige Rep."/>
+          <HomeReputation Name="Binnenlandse Rep."/>
+          <HasContract Name="Heeft Contract"/>
+          <ContractJob Name="Baan"/>
+          <Team Name="Team"/>
+          <NationalTeamJob Name="Nationale Baan"/>
+          <NationalTeam Name="Nationale Team"/>
+        </Staff>
+        <StaffRating Name="Training Waardering">
+          <Strength Name="Kracht"/>
+          <Aerobic Name="Aerobic"/>
+          <Goalkeeping Name="Keeper"/>
+          <Tactics Name="Tacktiek"/>
+          <BallControl Name="Balcontrole"/>
+          <Defending Name="Verdedigen"/>
+          <Attacking Name="Aanvallen"/>
+          <Shooting Name="Schieten"/>
+          <SetPieces Name="Lijnen Uitzetten"/>
+        </StaffRating>
+        <ChairmanAttributes Name="Voorzitter Eigenschappen">
+          <Business Name="Zaken"/>
+          <Interference Name="Interferentie"/>
+          <Patience Name="Geduld"/>
+          <Resources Name="Hulpmiddelen"/>
+        </ChairmanAttributes>
+        <CoachingAttributes Name="Trainer Eigenschappen">
+          <Attacking Name="Aanvallen"/>
+          <Defending Name="Verdedigen"/>
+          <Fitness Name="Fitnes"/>
+          <Goalkeepers Name="Keepers"/>
+          <Mental Name="Mentaal"/>
+          <Player Name="Speler"/>
+          <Tactical Name="Tacktisch"/>
+          <Technical Name="Technisch"/>
+          <ManManagement Name="People Management"/>
+          <WorkingWithYoungsters Name="Werken met Jeugd"/>      
+        </CoachingAttributes>
+        <StaffMentalAttributes Name ="Mentale Eigenschappen">
+          <Adaptability Name="Aanpassingsverm."/>
+          <JudgingPlayerAbility Name="CA Inschatten"/>
+          <JudgingPlayerPotential Name="Pa Inschatten"/>
+          <LevelOfDiscipline Name="Discipline"/>
+          <Motivating Name="Motivatie"/>
+          <Physiotherapy Name="Fysiotherapie"/>
+          <TacticalKnowledge Name="Tactische Kennis"/>
+        </StaffMentalAttributes>
+        <StaffPersonality Name="Persoonlijkheid">
+                    <Adaptability Name="Aanpassingsvermogen"/>
+                    <Ambition Name="Ambitie"/>
+                    <Controversy Name="Controversieel"/>
+                    <Determination Name="Doorzettingsverm."/>
+                    <Loyalty Name="Loyaliteit"/>
+                    <Pressure Name="Druk"/>
+                    <Professionalism Name="Profession."/>
+                    <Sportsmanship Name="Sportiviteit"/>
+                    <Temperament Name="Temperament"/>
+              </StaffPersonality>   
+        <NonTacticalAttributes Name="Niet Tactische Eigenschappen">
+                    <BuyingPlayers Name="Spelers Kopen"/>
+                    <HardnessOfTraining Name="Hardheid Trainingen"/>
+                    <MindGames Name="Gedachtespelletjes"/>
+                    <SquadRotation Name="Selectie Rotatie"/>
+              </NonTacticalAttributes>
+            <RolesAttributes Name="Stafposities">
+                    <AssistantManager Name="Assistant Manager"/>
+                    <Coach Name="Trainer"/>
+                    <FitnessCoach Name="Fitnes Coach"/>
+                    <GoalkeepingCoach Name="Keeperstrainer"/>
+                    <Manager Name="Manager"/>
+                    <Physio Name="Physio"/>
+                    <Scout Name="Scout"/>
+              </RolesAttributes>
+
+          <TacticalAttributes Name="Tactische Eigenschappen">
+                  <Attacking Name="Aanvallen"/>
+                  <Depth Name="Diepte"/>
+                  <Directness Name="Directheid"/>
+                  <Flamboyancy Name="Flamboytie"/>
+                  <Flexibility Name="Flexibiliteit"/>
+                  <FreeRoles Name="Vrije Rollen"/>
+                  <Marking Name="Mandekking"/>
+                  <OffSide Name="Buitenspel"/>
+                  <Pressing Name="Drukken"/>
+                  <SittingBack Name="Terughoudend"/>
+                  <Tempo Name="Tempo"/>
+                  <UseOfPlaymaker Name="Spelmaker gebruiken"/>
+                  <UseOfSubstitutions Name="Wisselspelers gebruiken"/>
+                  <Width Name="Breedte"/>      
+             </TacticalAttributes>
+                <GamerMentalAttributes Name="Mentale Eigenschappen">
+        	      <HandsOnApproach Name="Benaderen"/>
+        	      <DomesticPlayerBias Name="Binnenlandse Speler Aantrekkelijkehid"/>
+        	      <TacticalConsistency Name="Tactische Constantheid"/>
+        	      <ClubPlayerLoyalty Name="Club/Speler Loyaliteit"/>
+        	      <SquadDiscipline Name="Elftal Discipline"/>
+        	      <FinancialControl Name="Financiele Controle"/>
+            </GamerMentalAttributes>
+
+ <Config>
+      <Edit Name="Aanpassen"/>
+      <AddColumn Name="Voeg kolom toe"/>
+      <RemColumn Name="Kolom opslaan"/>
+      <AddRow Name="Voeg rij toe"/>
+      <RemRow Name="Rij opslaan"/>
+      <SaveChanges Name="Veranderingen opslaan"/>
+    </Config>
+  </MiniFMRTE>  
+
+  
+  <AutoUpdate>
+    <Message Name="Er is een nieuwe versie van FMRTE(v.@#VERSION#@) beschikbaar voor download.@#NEWLINE#@Wil je deze nu downloaden?"/>
+    <WindowTitle Name="Nieuwe Versie Beschikbaar"/>
+  </AutoUpdate>
+
+  <ToolTips>
+    <TitleBar>
+      <HomePage Name="Bezoek FMRTE Website"/>
+      <OnlineNews Name="FMRTE Online - Nieuws (0)"/>
+      <OnlineHelp Name="Online Help"/>
+      <Donate Name="Doneer"/>
+      <FutureTransfers Name="Toon Toekomstige Transfers"/>
+      <ShowRetirements Name="Toon Spelers Afscheiddatums"/>
+      <Filter Name="Zoek Filter"/>
+      <MassEdit Name="Massa Editor"/>
+      <Options Name="FMRTE Opties"/>
+      <PresetManager Name="Preset Manager"/>
+      <LoadGame Name="Laad de game data.."/>
+      <CurrentScreen Name="Toont in de editor de zelfde persoon/club als in je savegame"/>
+      <SaveButton Name="Veranderingen Opslaan..."/>
+      <Favorites Name="Snelle links"/>
+    </TitleBar>
+    <ScreenShot Name="Maak Een Screenshot..."/>
+        <MiniFMRTE Name="Toon/Verberg mini FMRTE"/>
+        <CloseFMRTE Name="Sluit FMRTE"/>
+        <MinimizeFMRTE Name="Minimaliseer FMRTE"/>
+    <MaximizeFMRTE Name="Maximaliseer"/>
+  </ToolTips>
+
+  <TransferCenter Name="Transfermarkt">
+    <TransferProposal Name="Transfer Voorstellen">
+      <ProposalInfo Name="Informatie">
+        <To Name="Naar"/>
+        <From Name="Van"/>
+        <Status Name="Status"/>
+        <Value Name="Waarde"/>
+        <Type Name="Type"/>
+        <Person Name="Persoon"/>
+      </ProposalInfo>    
+      <TransferType>
+        <Transfer Name="Overschrijving"/>
+        <Loan Name="Loan"/>
+      </TransferType>	  
+    </TransferProposal>
+  </TransferCenter>  
+  
+  <PresetManager Name="Voorprogramering Manager">
+    <ContextMenu>
+      <Presets Name="Presets..."/>
+      <Apply Name="Bevestigen "/>
+      <Run Name="Laad "/>
+      <CustomPresets Name="Standaard Presets"/>
+    </ContextMenu>
+    <AvaiablePresets Name="Beschikbare Presets"/>
+    <PresetInformation Name="Preset Informatie">
+      <CommandName Name="Commando Naam"/>
+      <Category Name="Categorie"/>
+      <Registered Name="Is geregistreerd?"/>
+      <ButtonNewCategory Name="Nieuwe Categorie"/>
+      <Actions Name="Actie uitgevoerd bij deze Preset">
+        <ObjectID Name="Object ID"/>
+        <ObjectType Name="Object Type"/>
+        <Attribute Name="Eigenschappen"/>
+		<TeamNumber Name="Team Aantal"/>
+        <Value Name="Waarde"/>
+        <ButtonAdd Name="Voeg toe"/>
+        <ButtonRemove Name="Verwijder"/>
+        <ButtonSave Name="Opslaan"/>        
+      </Actions>      
+    </PresetInformation>
+    <PresetOptions Name="Preset Opties">
+      <NewPreset Name="Nieuwe Preset"/>      
+      <ButtonNewPreset Name="Nieuwe Preset"/>
+      <ButtonLoad Name="Laad van bestand"/>
+      <ButtonSave Name="Opslaan"/>
+    </PresetOptions>
+    <ButtonOK Name="OK"/>
+  </PresetManager>
+  
+  <StatusBar>
+    <IngameDate Name="Ingame Datum: "/>
+    <SaveGameID Name="Save Game ID: "/>
+    <Humans Name=" - Menselijke Spelers: "/>
+    <Players Name=" - Spelers: "/>
+    <Staff Name=" - Technische Staf: "/>
+    <Teams Name=" - Teams: "/>
+    <Nations Name="Landen"/>
+    <Skin Name=" Skin: "/>
+  </StatusBar>
+  
+  <FMVersionSelect Name="Kies Je Versie">
+      <Info Name="FMRTE detecteert dat FM/WSM is geladen, maar herkent de game versie niet
+  Selecteer je game Versie."/>
+      <GameVersion Name="Game Versie"/>
+      <Warning Name="Let op dat je niet de verkeerde gameversie kiest.Hierdoor laadt FMRE de verkeerde data en kan het je savegame laten crashen.
+  Dus wees er zeker van dat je de juiste versie hebt gekozen.
+  
+  Notitie: Als je gameversie niet in de lijst staat, dan ondersteund FMRTE die versie van je game niet."/>
+      <Versions>
+        <FM_9_3_1_88284 Name="FM 2009 - 9.3.1 88284"/>
+        <FM_9_3_36289 Name="FM 2009 - 9.3 36289"/>
+        <FM_9_2_30301 Name="FM 2009 - 9.2 30301"/>
+        <FM_9_1_26064 Name="FM 2009 - 9.1 26064"/>
+        <WSM_9_3_1_88284 Name="WSM 2009 - 9.3.1 88284"/>
+        <WSM_9_3_36301 Name="WSM 2009 - 9.3 36301"/>
+        <WSM_9_2_30301 Name="WSM 2009 - 9.2 30301"/>
+        <WSM_9_1_26584 Name="WSM 2009 - 9.1 26584"/>
+        <WSM_9_1_26491 Name="WSM 2009 - 9.1 26491"/>
+      </Versions>
+  </FMVersionSelect>
+  
+   <Tactics Name="Tactieken">
+      <Rating Name="Waardering"/>
+      <TopFormations Name="Beste Formatie"/>
+      <Positions Name="Positie"/>
+      <MinCondition Name="Min. Conditie"/>   
+  </Tactics>
+  
+  <Skins Name="Skins">
+      <Skin Name="Skin"/>
+      <Author Name="Autheur"/>
+      <Version Name="Versie"/>
+      <Contact Name="Contact"/>
+      <Preview Name="Voorbeeld"/>
+  </Skins>
+  
+  <WonderKidGenerator Name="Wonder Kind Generator">
+      <Position Name="Positie"/>
+      <Attributes Name="Eigenschappen"/>
+      <AttributesList Name="Eigenschappen Lijst"/>
+      <SpecialAttributes Name="Speciale Eigenschappen"/>
+      <AdditionalAttributes Name="Extra Eigenschappen"/>
+      <NormalAttributes Name="Normale Eigenschappen"/>
+      <Probabilities Name="Voorspelling">
+        <Range1 Name="Eigenschap Bereik 0-5 :"/>
+        <Range2 Name="Eigenschap Bereik 6-8 :"/>
+        <Range3 Name="Eigenschap Bereik 9-11 :"/>
+        <Range4 Name="Eigenschap Bereik 12-14 :"/>
+        <Range5 Name="Eigenschap Bereik 15-18 :"/>
+        <Range6 Name="Eigenschap Bereik 19-20 :"/>
+        <Normal Name="Normale Eigenschappen - Voospelling">
+          <Description Name="Deze voorspellingen zijn voor alle andere eigenschappen die niet specifiek voor deze positie zijn"/>
+        </Normal>
+        <Special Name="Speciale Eigenschappen - Voorspelling">
+          <Description Name="Deze voorspellingen worden gebruikt om de meeste belangrijke eigenschappen te genereren"/>
+        </Special>
+        <Additional Name="Extra Eigenschappen - Voorspelling">
+          <Description Name="Deze voorspellingen wordt gebruikt om belangrijke maar niet de belangrijkste eigenschappen te genereren"/>
+        </Additional>
+      </Probabilities>
+      <SaveMessage Name="Wonder Kind Generator Instellingen zijn opgeslagen.."/>
+  </WonderKidGenerator>
+  
+</MainWindow>

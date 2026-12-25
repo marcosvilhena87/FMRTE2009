@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ActionManager xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Command>SUPER_COACH</Command>
+  <Category>FMRTE</Category>
+  <Registered>true</Registered>
+  <Actions>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>StaffMentalAttributes.Motivating</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>StaffMentalAttributes.Determination</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>CA</Attribute>
+      <Value>199</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg>0</ExtraArg>
+    </Action>
+  </Actions>
+</ActionManager>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ActionManager xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Command>SUPER TEAM</Command>
+  <Category>TEST</Category>
+  <Registered>true</Registered>
+  <Actions>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>CA</Attribute>
+      <Value>200</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>PA</Attribute>
+      <Value>200</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>StaffMentalAttributes.Determination</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>StaffMentalAttributes.LevelOfDiscipline</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>StaffMentalAttributes.Motivating</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>MentalAttributes.Determination</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>MentalAttributes.Flair</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>PhysicalAttributes.NaturalFitness</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>MentalAttributes.Aggression</Attribute>
+      <Value>18</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>HiddenAttributes.Consistency</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>HiddenAttributes.ImportantMatches</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>HiddenAttributes.InjuryProness</Attribute>
+      <Value>1</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>HiddenAttributes.Versatility</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>ClubStaffMembers</Destination>
+      <Attribute>StaffMentalAttributes.Adaptability</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>TeamPlayers</Destination>
+      <Attribute>PersonalityAttributes.Adaptability</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>PersonalityAttributes.Ambition</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>PersonalityAttributes.Loyalty</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>PersonalityAttributes.Pressure</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>PersonalityAttributes.Professional</Attribute>
+      <Value>20</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+    <Action>
+      <Destination>Player</Destination>
+      <Attribute>PersonalityAttributes.Controversy</Attribute>
+      <Value>1</Value>
+      <DestinationID>0</DestinationID>
+      <ExtraArg />
+    </Action>
+  </Actions>
+</ActionManager>
